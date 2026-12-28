@@ -1,15 +1,15 @@
 {
-  "name": "hinge-profile-optimizer",
-  "version": "1.2.1",
-  "description": "Research-backed Hinge profile audits, photo strategy, prompt writing, settings review, and implementation support.",
+  "name": "tinder-profile-optimizer",
+  "version": "2.0.0",
+  "description": "Research-backed Tinder profile audits, photo strategy, bio writing, settings review, and implementation support.",
   "author": {
     "name": "b1rdmania"
   },
-  "homepage": "https://github.com/b1rdmania/hinge-profile-optimizer",
-  "repository": "https://github.com/b1rdmania/hinge-profile-optimizer",
+  "homepage": "https://github.com/poojizzel/hinge-profile-optimizer",
+  "repository": "https://github.com/poojizzel/hinge-profile-optimizer",
   "license": "MIT",
   "keywords": [
-    "hinge",
+    "tinder",
     "dating-profile",
     "profile-writing",
     "photo-selection"

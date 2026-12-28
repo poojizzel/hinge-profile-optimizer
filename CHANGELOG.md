@@ -1,6 +1,13 @@
 # Changelog
 
-## Unreleased
+## 2.0.0 — 2026-12-28
+
+- Rebuild the skill for Tinder and rename it to `tinder-profile-optimizer`. The Hinge version stays available upstream at b1rdmania/hinge-profile-optimizer.
+- Replace the Hinge prompt list with `tinder-bio-and-prompts.md`, and the Hinge settings with `tinder-settings.md`.
+- New audit weights: photos 50, bio and prompts 25, completeness 10, signaling 15.
+- Photo guidance for full-screen crops without captions.
+- Reply in the user's language, with German bio examples and writing advice.
+- Correct three claims wrongly attributed to Tyson et al. (2016).
 
 - Grok Bot install: paste the repo URL into a Grok Bot chat. `AGENTS.md` tells the installing agent which folder to copy. Grok Build uses the Claude Code install.
 

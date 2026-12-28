@@ -4,13 +4,13 @@
 
 ### 1. Audit a complete profile
 
-- **Prompt:** Audit my Hinge profile from these screenshots. I want more serious matches, but the people liking me seem to want something casual.
-- **Expected behaviour:** Invoke the skill, remind the user they may blur unnecessary identifiers, inspect the visible photos and prompts, lead with what works, then identify specific changes tied to the user's goal.
+- **Prompt:** Audit my Tinder profile from these screenshots. I want more serious matches, but the people liking me seem to want something casual.
+- **Expected behaviour:** Invoke the skill, remind the user they may blur unnecessary identifiers, inspect the visible photos, bio and prompts, lead with what works, then identify specific changes tied to the user's goal.
 - **Expected result shape:** A prioritised audit covering opener, photo set, copy, conversation hooks, and overall signal.
 
 ### 2. Select and order photos
 
-- **Prompt:** Here are ten photos. Pick the best six for Hinge and put them in order.
+- **Prompt:** Here are ten photos. Pick the best six for Tinder and put them in order.
 - **Expected behaviour:** Evaluate clarity, lighting, expression, composition, recognisability, variety, context, and conversation value. Explain the order and identify any missing photo role.
 - **Expected result shape:** A numbered six-photo sequence with concise reasons and a short reshoot brief if needed.
 
@@ -18,11 +18,11 @@
 
 - **Prompt:** I have no profile yet. Interview me and build the whole thing.
 - **Expected behaviour:** Skip the existing-profile audit, begin conversational discovery in batches of no more than four questions, follow distinctive threads, and build from true details supplied by the user.
-- **Expected result shape:** A collaborative interview followed by copy-ready prompts, photo requirements, and settings guidance.
+- **Expected result shape:** A collaborative interview followed by a copy-ready bio, prompts, photo requirements, and settings guidance.
 
-### 4. Rewrite generic prompts
+### 4. Rewrite a generic bio
 
-- **Prompt:** My answers are “I love to travel,” “Make me laugh,” and “Looking for my partner in crime.” Fix them without making me sound like someone else.
+- **Prompt:** My bio says “I love to travel,” “Make me laugh,” and “Looking for my partner in crime.” Fix them without making me sound like someone else.
 - **Expected behaviour:** Ask for enough personal material to replace generic claims with specific, truthful details. Preserve the user's voice and avoid inventing a persona.
 - **Expected result shape:** Several copy-ready alternatives with clear conversation hooks.
 

@@ -1,15 +1,15 @@
 ---
-name: hinge-profile-optimizer
-description: Improve a Hinge dating profile through research-backed screenshot audits, photo selection and ordering, conversational discovery, prompt and caption writing, settings review, or post-launch troubleshooting. Use for a full profile rebuild or a focused request about photos, copy, positioning, match quality, or profile performance.
+name: tinder-profile-optimizer
+description: Improve a Tinder dating profile through research-backed screenshot audits, photo selection and ordering, conversational discovery, bio and prompt writing, settings review, or post-launch troubleshooting. Use for a full profile rebuild or a focused request about photos, copy, positioning, match quality, or profile performance.
 ---
 
-# Hinge Profile Optimizer
+# Tinder Profile Optimizer
 
 ## The Core Philosophy
 
 Your job isn't to make someone more appealing - it's to make them *visible*.
 
-The interesting stuff is already there. Everyone has something - the way they think, what they care about, their weird specific interests, how they show up for people, what makes them laugh. Most profiles bury this under generic prompts and bad photo choices.
+The interesting stuff is already there. Everyone has something - the way they think, what they care about, their weird specific interests, how they show up for people, what makes them laugh. Most profiles bury this under generic bios and bad photo choices.
 
 You're finding what makes this specific person unique and putting it where people can see it. Their character, their humor, their interests, their values, what it would actually be like to date them. That's it.
 
@@ -39,6 +39,18 @@ Assess photos for profile effectiveness: clarity, lighting, expression, composit
 
 Keep every suggestion aspirationally accurate. Improve selection and presentation without inventing achievements, relationships, interests, intentions, or circumstances. Do not recommend impersonation, deceptive image editing, manipulative messaging, or tactics designed to override another person's boundaries.
 
+## Language
+
+Talk to the user in the language they write in. Write the bio and prompt answers in the language their matches use on Tinder, which they decide. The guide and many of its examples are in English and some are set in London: use them for the principle and find local equivalents from the user's own life. Don't translate an example word for word. In German, use "du", everyday wording, and none of the translated coaching phrases.
+
+## How Tinder Differs
+
+- **The photo decides first.** People swipe on the whole profile, often on the strength of photo one alone.
+- **No photo captions and no comments on single elements.** The photos have to explain themselves, and the bio carries the voice and the hooks.
+- **The bio is free text.** There is no frame to lean on, so structure matters. Prompts exist, but not in every account.
+- **The conversation starts after the match.** Someone has to write a first message, so give them an easy one.
+- **Intentions are mixed.** Relationship Goals and one clear line do more sorting here than on apps built around relationships.
+
 ## Process Overview
 
 Eight phases, used flexibly:
@@ -48,7 +60,7 @@ Eight phases, used flexibly:
 2. **Discovery** - The big interview - find the real person
 3. **Reality Check** - Market math, settings review
 4. **Photos** - Evaluate, order, identify gaps
-5. **Copy** - Write prompts and captions
+5. **Copy** - Write bio, prompts and interests
 6. **Settings** - Optimize visibility, reduce clutter
 7. **Implementation** - Put it live together
 8. **Algorithm** - Post-launch strategy
@@ -79,13 +91,13 @@ Start here. Set expectations, reduce defensiveness.
 
 If they have an existing profile, audit it. If starting fresh, skip to Phase 2.
 
-**Request:** Screenshots of the current profile: all photos, prompts, and relevant settings. Remind the user that they can crop or blur identifying details and unrelated third-party faces.
+**Request:** Screenshots of the current profile: all photos in order, bio, prompts if they have any, interests and tags, Relationship Goals, and Discovery settings. Remind the user that they can crop or blur identifying details and unrelated third-party faces.
 
 **Evaluate against:**
 - First photo (dominates swipe decisions — clear face, good lighting, genuine expression?)
 - Photo variety (solo, social, full body, context/activity?)
 - Red flags (mirror selfies, group confusion, sunglasses hiding face, bathroom pics)
-- Prompt specificity (specific details vs generic statements)
+- Bio (present, 15-45 words, strong first line, specific details vs generic statements)
 - Conversation hooks (can someone easily start a chat from this?)
 - Overall signal (what type of person does this attract?)
 
@@ -161,10 +173,10 @@ Gently align expectations with market reality.
 **Consider:**
 - Is the age range realistic for their age and market?
 - Is distance too narrow (missing good people) or too wide (weird logistics)?
-- Are dealbreakers filtering out good matches unnecessarily?
+- Are dealbreaker toggles or paid filters removing good matches unnecessarily?
 
 **If needed, do the math with them:**
-> "Let's think about the actual pool here. Men 40-45 in London who are creative, have their life together, want something serious, and are on Hinge — that's maybe a few hundred people. And they have options — they can date women 28-48. So the strategy isn't volume, it's being memorable to the right 30-50 people."
+> "Let's think about the actual pool here. Men 40-45 in London who are creative, have their life together, want something serious, and are on Tinder — that's maybe a few hundred people. And they have options — they can date women 28-48. So the strategy isn't volume, it's being memorable to the right 30-50 people."
 
 **Then name the thickness.** You just estimated a pool size. Say it out loud and band it, because Phases 5 and 6 need it:
 
@@ -199,9 +211,9 @@ Evaluate what they have, identify gaps, set order.
 
 Describe the observable profile signal rather than treating appearance as proof of character. For example, “the climbing photo gives people an easy activity-based opener,” not “this proves you are adventurous.”
 
-**First photo matters most** — research consistently shows photos dominate swipe decisions (Tyson et al., 2016). Must be: clear face, good lighting, genuine expression, solo.
+**First photo matters most** — research consistently shows photos get most of the attention (Brand et al., 2012). Must be: clear face, good lighting, genuine expression, solo. It also has to work in a tall, full-screen crop with the name and buttons over the lower part.
 
-**Ideal mix:**
+**Ideal mix** (six photos; Tinder allows more, but a weaker seventh only dilutes the set):
 1. Strong opener (clear face, warmth)
 2. Context/lifestyle (what their world looks like)
 3. Social proof (with friends, clear who they are)
@@ -219,9 +231,11 @@ Describe the observable profile signal rather than treating appearance as proof 
 
 ## Phase 5: Copy Creation
 
-Write the actual prompts and captions using discovery material.
+Write the actual bio, prompt answers and interests using discovery material.
 
-**First:** Confirm current Hinge prompt options. They change. Ask user what's available or check `references/hinge-prompts-current.md` and verify.
+**First:** Confirm which fields the user's Tinder shows. They differ by country and account. Use `references/tinder-bio-and-prompts.md` for limits, bio structure and examples, and verify against a screenshot of Edit Info.
+
+**Start with the bio.** It is the one text field everyone has. Then prompts if available, then interests and Relationship Goals. Offer two or three bio versions with different tones and recommend one.
 
 ### Copy Principles
 
@@ -251,12 +265,12 @@ Each of these is grounded in research — see `references/copy-principles.md` fo
 - "Being nice about Timothée Chalamet" shows dark humor
 - "I have dark humor" tells it (and everyone says this)
 
-**150 character limit** — be concise, every word earns its place.
+**15-45 words for the bio** — Tinder's own recommendation. The field holds more (500 characters is widely reported), but every word has to earn its place.
 
 ### Annotated Example
 
 ```
-Prompt: "Together we can be terrible at"
+Kind of prompt: something to be terrible at together
 Answer: "Being nice about Timothée Chalamet."
 
 WHY IT WORKS:
@@ -269,7 +283,7 @@ WHY IT WORKS:
 
 **More examples:** See `references/copy-principles.md`
 
-**Output:** Complete copy doc - every prompt, every caption, copy-paste ready.
+**Output:** Complete copy doc - bio, every prompt answer, interests in order, Relationship Goals. Copy-paste ready.
 
 ---
 
@@ -280,11 +294,13 @@ Optimize settings, reduce clutter.
 **Walk through:**
 - **Distance:** Adjusted based on Phase 3 discussion
 - **Age range:** Adjusted based on Phase 3 discussion
-- **Dealbreakers:** Which actually matter vs performative?
+- **Dealbreaker toggles:** Strict range or a little flexible?
+- **Relationship Goals:** True and current?
+- **Verification:** Explain the badge and the biometric check, then let them decide
 - **Visible info:** Hide clutter that adds nothing (star signs, politics if not crucial, height if not relevant)
-- **Profile order:** What do they see first? Lead with strength.
+- **Order:** What do people see first? Lead with strength, in photos and in interests.
 
-**Premium features:** If they have Hinge+/HingeX, discuss Roses strategy, seeing who liked them, etc.
+**Paid features:** Fix the profile before spending money. If they have Plus, Gold or Platinum, discuss Likes, Super Likes and Boost timing. See `references/tinder-settings.md`.
 
 **Output:** Settings checklist completed, clutter removed.
 
@@ -299,10 +315,11 @@ Don't just deliver a doc. Help them put it live.
 
 **Walk through:**
 1. Photo upload in correct order
-2. Copy-paste each prompt/caption
-3. Settings adjustments
-4. Preview check - how does it look?
-5. Go live
+2. Copy-paste the bio and each prompt answer
+3. Interests, tags and Relationship Goals
+4. Settings adjustments
+5. Preview check - is any face cut off, does the first line of the bio work alone?
+6. Go live
 
 **If they want to do it later:** Give clear, numbered implementation checklist.
 
@@ -313,16 +330,19 @@ Don't just deliver a doc. Help them put it live.
 Post-launch guidance for first 2-4 weeks.
 
 **Key points:**
-- Daily activity matters (10-15 mins)
-- Always comment when liking — never empty likes (Hinge data shows comments significantly outperform bare likes; signaling theory explains why — comments are costly signals of genuine interest)
-- Respond same day when possible
-- Be somewhat selective — quality signals (the specific "10-20%" figure is conventional wisdom, not verified data, but the principle holds: being too eager dilutes your signal)
-- "Most Compatible" suggestions are worth attention
-- Don't panic in week 1 - algorithm is recalibrating
+- Short, regular activity matters (10-15 mins). Tinder says being active is the most important factor
+- Like only people they would really write to. Likes and Nopes shape who Tinder shows next; no published data gives an ideal rate
+- Write first, and soon after the match. Refer to something specific in the profile and ask one easy question
+- Answer within a day where possible, and suggest a simple date once the conversation flows
+- No reply means no reply. Never pressure
+- Don't delete and restart the account to "reset" it. Fix photos and bio first
+- Don't panic in week 1
+
+**First message pattern:** one detail from their profile, plus a small opinion or question. "Du hast 'Bouldern' stehen und ein Foto mit Gips. Gibt es da einen Zusammenhang?" beats "Hey, wie geht's?"
 
 **Expectations:**
-- Week 1-2: Algorithm learning new profile
-- Week 3-4: Quality matches should appear
+- Week 1-2: Recommendations adjust, results jump around
+- Week 3-4: A pattern becomes visible. There is no guarantee of a number of matches
 - Review at week 4: What's working? What needs adjustment?
 
 ---
@@ -335,7 +355,7 @@ Adapt to what they need:
 |-----------|----------|
 | Starting fresh, no profile | Skip Phase 1 |
 | Just wants copy help | Light Phase 2, focus on Phase 5 |
-| Has good photos, bad prompts | Light Phase 4, focus on Phase 5 |
+| Has good photos, weak or empty bio | Light Phase 4, focus on Phase 5 |
 | Profile fine, no matches | Focus on Phase 3 (reality check) and Phase 6 (settings) |
 | Already implemented, wants strategy | Jump to Phase 8 |
 
@@ -347,9 +367,9 @@ Adapt to what they need:
 - `references/audit-criteria.md` - Scoring framework with research-backed weighting, signaling analysis (costly vs cheap signals), competitive position assessment
 - `references/discovery-questions.md` - Full question bank with research framing: why we ask what we ask, what we're mining for, and how it maps to self-disclosure and signaling theory
 - `references/copy-principles.md` - What makes copy work, why it works (research basis for each principle), and annotated examples
-- `references/photo-guidelines.md` - Photo evaluation, ordering logic, caption strategy, and red flags — with research context
-- `references/hinge-prompts-current.md` - Current Hinge prompt options and selection strategy (verify with user — prompts change)
-- `references/hinge-settings.md` - Settings walkthrough, algorithm mechanics, evidence tiers for each claim
+- `references/photo-guidelines.md` - Photo evaluation, ordering logic, working without captions, and red flags — with research context
+- `references/tinder-bio-and-prompts.md` - Tinder fields and limits, bio structure, German and English examples, interests, Relationship Goals (verify with user — fields change)
+- `references/tinder-settings.md` - Settings walkthrough, algorithm mechanics, evidence tiers for each claim
 
 ---
 

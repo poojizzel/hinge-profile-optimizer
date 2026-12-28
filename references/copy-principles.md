@@ -6,13 +6,15 @@ What makes profile copy work, with annotated examples. These principles aren't j
 
 ## The Core Idea
 
+On Tinder, "copy" means the bio first, then prompts if the app offers them, and interests. Limits and bio structure are in `tinder-bio-and-prompts.md`.
+
 Profile copy should:
 1. Show who they actually are (not who they think they should be)
 2. Give people something to respond to (conversation hooks)
 3. Attract the right people AND repel the wrong ones (filtering)
 4. Be memorable (stand out from thousands of generic profiles)
 
-**The research basis:** Creative, original profiles are independently rated as more intelligent, funnier, and more attractive — even controlling for photos (Fiore et al., 2008). On relationship-focused apps like Hinge, text quality matters more than on purely swipe-based platforms (Sumter et al., 2017). And in a market where top profiles receive 10-100x the attention of median ones (Bruch & Newman, 2018), differentiation is survival.
+**The research basis:** Creative, original profiles are independently rated as more intelligent, funnier, and more attractive — even controlling for photos (Fiore et al., 2008). Tinder is more photo-driven than prompt-based apps, but text still moves the result: in an experiment on Tinder itself, male profiles with a bio got about four times as many matches from women as those without (Tyson et al., 2016). And in a market where top profiles receive 10-100x the attention of median ones (Bruch & Newman, 2018), differentiation is survival.
 
 ---
 
@@ -36,9 +38,9 @@ Generic statements are forgettable and say nothing. Specific details show person
 
 ### 2. Every Element = Conversation Hook
 
-Every prompt answer should make it easy for someone to start a conversation.
+The bio and every prompt answer should make it easy for someone to start a conversation.
 
-**Why this works (research):** OkCupid's data (Rudder, *Dataclysm*, 2014) showed that messages referencing specific profile content had reply rates 30-40% higher than generic openers. Hinge's own data confirms the pattern: comments with likes significantly outperform bare likes. The mechanism is simple — a prompt that gives someone something to say gets comments; a prompt that's a closed statement doesn't. And on Hinge, comments are the primary signal of genuine interest.
+**Why this works (research):** OkCupid's data (Rudder, *Dataclysm*, 2014) showed that messages referencing specific profile content had reply rates 30-40% higher than generic openers. The mechanism is simple: a line that gives someone something to say gets a first message, and a closed statement doesn't. On Tinder nobody can comment on a single photo or line, so after the match your bio is the best material they have.
 
 **Good hooks invite:**
 - Questions ("Wait, why do you hate him?")
@@ -114,6 +116,8 @@ Stating a quality is weak. Demonstrating it is strong.
 
 ## Annotated Examples
 
+The examples are lines that work as a prompt answer or inside a bio. The prompt wording shows the idea; it is not a list of what Tinder offers. For whole bios and German examples, see `tinder-bio-and-prompts.md`.
+
 ### Example 1: The Opinion Hook
 
 **Prompt:** "Together we can be terrible at"
@@ -121,7 +125,7 @@ Stating a quality is weak. Demonstrating it is strong.
 
 **Why it works:**
 - Specific opinion (not generic)
-- Polarizing = filters (fans swipe left, haters engage)
+- Polarizing = filters (fans swipe left, haters swipe right)
 - Implies dark humor without stating it
 - Instant conversation hook (everyone has a take)
 - "Together" = collaborative framing, not solo bitterness
@@ -188,15 +192,14 @@ Stating a quality is weak. Demonstrating it is strong.
 
 ### Example 6: The Self-Deprecating Flex
 
-**Prompt:** "Believe it or not"
-**Answer:** "Literally my life. [Meme about career]. [Business name]: where corporate logos go to get slightly better."
+**Line in the bio:** "Graphic designer. Where corporate logos go to get slightly better."
 
 **Why it works:**
 - Uses humor to mention work without bragging
 - Self-deprecating but confident
 - Shows they don't take themselves too seriously
 - Industry insider joke lands with right people
-- Meme format = personality
+- Short enough to leave room for something personal
 
 ---
 
@@ -243,8 +246,18 @@ Stating a quality is weak. Demonstrating it is strong.
 
 ---
 
-## Character Limit
+## Writing in German
 
-Hinge: 150 characters per prompt answer
+- Use "du" and the words they use when speaking. Read it aloud.
+- German sentences grow quickly. Cut filler such as "eigentlich", "auf jeden Fall", "einfach mal".
+- Generic phrases exist in German too: "Lebe, liebe, lache", "Für jeden Spaß zu haben", "Ich bin eher der spontane Typ", "Netflix und Pizza", "Frag einfach", "Keine Ahnung, was ich hier schreiben soll", "Pferde stehlen".
+- Dry understatement usually works better than superlatives.
+- Replace London references with places and habits from their own city, but nothing that shows where they live.
+
+---
+
+## Length
+
+Bio: 15-45 words (Tinder's recommendation). Prompt answers: one short sentence or two.
 
 Every word must earn its place. Cut ruthlessly.

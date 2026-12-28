@@ -2,13 +2,13 @@
 set -euo pipefail
 
 repo_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-packaged_skill="$repo_root/skills/hinge-profile-optimizer"
+packaged_skill="$repo_root/skills/tinder-profile-optimizer"
 reference_files=(
   audit-criteria.md
   copy-principles.md
   discovery-questions.md
-  hinge-prompts-current.md
-  hinge-settings.md
+  tinder-bio-and-prompts.md
+  tinder-settings.md
   photo-guidelines.md
   research-findings.md
 )
@@ -29,4 +29,4 @@ cp "$repo_root/agents/openai.yaml" "$packaged_skill/agents/openai.yaml"
 for file in "${reference_files[@]}"; do
   cp "$repo_root/references/$file" "$packaged_skill/references/$file"
 done
-echo "Updated skills/hinge-profile-optimizer from the repository-root skill."
+echo "Updated skills/tinder-profile-optimizer from the repository-root skill."

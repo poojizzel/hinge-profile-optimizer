@@ -1,25 +1,25 @@
 {
-  "name": "hinge-profile-optimizer",
-  "version": "1.2.1",
-  "description": "Research-backed Hinge profile audits, photo strategy, prompt writing, settings review, and implementation support.",
+  "name": "tinder-profile-optimizer",
+  "version": "2.0.0",
+  "description": "Research-backed Tinder profile audits, photo strategy, bio writing, settings review, and implementation support.",
   "author": {
     "name": "b1rdmania",
     "url": "https://github.com/b1rdmania"
   },
-  "homepage": "https://github.com/b1rdmania/hinge-profile-optimizer",
-  "repository": "https://github.com/b1rdmania/hinge-profile-optimizer",
+  "homepage": "https://github.com/poojizzel/hinge-profile-optimizer",
+  "repository": "https://github.com/poojizzel/hinge-profile-optimizer",
   "license": "MIT",
   "keywords": [
-    "hinge",
+    "tinder",
     "dating-profile",
     "profile-writing",
     "photo-selection"
   ],
   "skills": "./skills/",
   "interface": {
-    "displayName": "Hinge Profile Optimizer",
+    "displayName": "Tinder Profile Optimizer",
     "shortDescription": "Research-backed profile feedback and rewriting.",
-    "longDescription": "Build a more distinctive and honest Hinge profile through screenshot audits, photo selection, conversational discovery, prompt writing, settings review, and implementation support.",
+    "longDescription": "Build a more distinctive and honest Tinder profile through screenshot audits, photo selection, conversational discovery, bio writing, settings review, and implementation support.",
     "developerName": "b1rdmania",
     "category": "Entertainment",
     "capabilities": [
@@ -27,15 +27,15 @@
       "Write"
     ],
     "brandColor": "#FF4D6D",
-    "composerIcon": "./assets/hinge-profile-logo.png",
-    "logo": "./assets/hinge-profile-logo.png",
-    "websiteURL": "https://github.com/b1rdmania/hinge-profile-optimizer",
-    "privacyPolicyURL": "https://github.com/b1rdmania/hinge-profile-optimizer/blob/main/PRIVACY.md",
-    "termsOfServiceURL": "https://github.com/b1rdmania/hinge-profile-optimizer/blob/main/TERMS.md",
+    "composerIcon": "./assets/tinder-profile-logo.png",
+    "logo": "./assets/tinder-profile-logo.png",
+    "websiteURL": "https://github.com/poojizzel/hinge-profile-optimizer",
+    "privacyPolicyURL": "https://github.com/poojizzel/hinge-profile-optimizer/blob/main/PRIVACY.md",
+    "termsOfServiceURL": "https://github.com/poojizzel/hinge-profile-optimizer/blob/main/TERMS.md",
     "defaultPrompt": [
-      "Audit my current Hinge profile from these screenshots.",
+      "Audit my current Tinder profile from these screenshots.",
       "Help me choose and order my six profile photos.",
-      "Interview me and write Hinge prompts that sound like me."
+      "Interview me and write a Tinder bio that sounds like me."
     ]
   }
 }

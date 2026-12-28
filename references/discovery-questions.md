@@ -18,6 +18,10 @@ The questions below look random. They're not. The interview is designed around w
 
 ---
 
+**On Tinder this feeds a short text.** The bio has room for two or three details, so go for the few strongest ones rather than full coverage. The rest is useful for choosing photos and interests, and for later conversations.
+
+---
+
 ## Framing
 
 Before diving in:
@@ -125,9 +129,11 @@ Before diving in:
 - What are you actually looking for?
 - Serious relationship, casual, open to seeing?
 - What does "serious relationship" look like to you?
+- Which Relationship Goal would you honestly pick on Tinder?
 
 **What's gone wrong:**
-- What's been frustrating about dating apps?
+- What's been frustrating about Tinder and other dating apps?
+- Is the problem too few matches, the wrong matches, or chats that die?
 - What's the pattern with people you've matched with?
 - What are you trying to avoid?
 
@@ -236,7 +242,10 @@ Use this to capture findings:
 - Insider refs:
 
 ## Best Material for Profile
-1.
-2.
-3.
+1. First line of the bio:
+2. Warmth or contrast:
+3. Closing hook:
+
+## Better shown in a photo or as an interest
+-
 ```

@@ -1,17 +1,17 @@
 {
-  "name": "hinge-profile-optimizer",
+  "name": "tinder-profile-optimizer",
   "owner": {
     "name": "b1rdmania",
     "email": ""
   },
   "metadata": {
-    "description": "Research-backed Hinge dating profile optimization. Discovery interview, game theory analysis, photo strategy, copy creation, and settings optimization.",
-    "version": "1.2.1"
+    "description": "Research-backed Tinder dating profile optimization. Discovery interview, game theory analysis, photo strategy, copy creation, and settings optimization.",
+    "version": "2.0.0"
   },
   "plugins": [
     {
-      "name": "hinge-profile-optimizer",
-      "description": "Research-backed Hinge profile optimization covering audit, discovery, photo strategy, prompt writing, settings, implementation, and post-launch review.",
+      "name": "tinder-profile-optimizer",
+      "description": "Research-backed Tinder profile optimization covering audit, discovery, photo strategy, bio writing, settings, implementation, and post-launch review.",
       "source": "./",
       "strict": false,
       "skills": ["./"]

@@ -6,7 +6,7 @@ How to evaluate, select, and order photos.
 
 ## First Photo (Most Critical)
 
-Photos dominate swipe decisions — research consistently shows they're the primary factor in whether someone keeps looking or moves on (Tyson et al., 2016; Brand et al., 2012). First photo matters most because profiles receive only seconds of attention, and most of that time is spent on photos.
+Photos dominate swipe decisions — research consistently shows they get most of the visual attention (Brand et al., 2012), and more photos raised matches in a Tinder experiment (Tyson et al., 2016). First photo matters most because profiles receive only seconds of attention, and most of that time is spent on photos.
 
 ### Requirements
 - ☐ Face clearly visible (no sunglasses, not too distant)
@@ -17,6 +17,7 @@ Photos dominate swipe decisions — research consistently shows they're the prim
 - ☐ Clean background (not cluttered)
 - ☐ Eye contact with camera
 - ☐ Recent (within last year)
+- ☐ Works in a tall, full-screen crop: face in the upper half, because name and buttons cover the bottom
 
 ### First Photo Red Flags
 - Selfie (especially mirror selfie)
@@ -31,6 +32,10 @@ Photos dominate swipe decisions — research consistently shows they're the prim
 ---
 
 ## Ideal Photo Mix (6 Photos)
+
+Tinder has room for up to nine photos (third-party figure, check the app) and advises at least five. Six strong ones are a good target. Add more only if each is as strong as the others and shows something new. Never keep a weak photo to fill a slot. In Tyson et al. (2016), going from one photo to three raised a male test profile from 44 to 238 matches after four hours.
+
+**Loops:** a short looping video can replace one photo, for example of a hobby. Not in position 1 unless the face is clear from the first frame.
 
 ### Position 1: The Opener
 **Purpose:** Make them want to see more
@@ -68,7 +73,7 @@ Photos dominate swipe decisions — research consistently shows they're the prim
 - Humor
 - Unexpected
 - Conversation starter
-- Could be a meme if it fits their vibe
+- Still a photo with them in it. A meme or quote uses a slot without showing the person
 
 ---
 
@@ -91,7 +96,7 @@ For each photo, articulate:
 - What does this show about them?
 - What kind of person would be attracted to this?
 - Does it add something the other photos don't?
-- Could someone easily comment on it?
+- Could someone easily write a first message about it?
 
 ---
 
@@ -181,22 +186,28 @@ If they need new photos, suggest:
 
 ---
 
-## Caption Strategy
+## Making Photos Work Without Captions
 
-On Hinge, every photo can have a prompt and caption. This means photo captions are roughly half of someone's total profile text. Leaving them empty wastes half your real estate — and on an app where text quality matters more than on purely swipe-based platforms (Sumter et al., 2017), that's a significant missed opportunity.
+Tinder has no caption field for each photo. A photo that needs explaining doesn't work, so the hook has to be visible.
 
-**The job of a photo caption:** The photo shows what you look like. The caption shows who you are. A photo of someone at a restaurant tells you nothing. A caption that says "I have opinions about this ramen" tells you something about their personality and gives you something to say.
+**Test:** show the photo to someone for two seconds. Can they say what is happening and ask a question about it?
 
-**Photo captions should:**
-- Add context the photo can't show (personality, humor, opinion)
-- Create conversation hooks — something someone could easily comment on
-- Show personality in the person's actual voice
-- Be concise (the photo is doing the visual work; the caption adds the human layer)
+**Put the hook in the picture:**
+- A clear activity instead of a pose
+- One recognisable object or place that says something about them
+- A moment that begs a question: flour everywhere, the wrong boat, a trophy for something silly
+
+**Let the bio finish the story.** One line can refer to a photo ("Foto 4: Der Kuchen war vorher ein Kuchen"). Do this once at most, and check the line again whenever the photo order changes.
 
 **Don't:**
-- Leave prompts empty (completeness affects both algorithm and perception)
-- Just describe what's in the photo ("Me at the beach" — the viewer can see that)
-- Be generic ("Good times!" — a cheap signal that says nothing)
-- Waste the caption on a location tag alone — the location feature handles that
+- Write text onto the photo or use collages. They look like ads and get cut by the crop
+- Show a home address, number plate, workplace badge or other people's children
 
-**The research context:** OkCupid data showed that messages referencing specific profile content got 30-40% more replies. A good photo caption gives someone that specific thing to reference. "Great photo" is a generic compliment; "Wait, is that the ramen place on Kingsland Road?" is a real conversation. The caption creates the hook that makes the photo a conversation starter instead of just a picture.
+**The research context:** OkCupid data showed that messages referring to specific profile content got 30-40% more replies. A readable photo gives someone that specific thing.
+
+## Preview Before Going Live
+
+- [ ] Check every photo in Tinder's preview, not only in the gallery
+- [ ] No face cut off or covered by text and buttons
+- [ ] The first photo also works small, because it appears as a thumbnail in lists and chats
+- [ ] If Tinder can reorder photos automatically and that is switched on, decide on purpose whether to keep it

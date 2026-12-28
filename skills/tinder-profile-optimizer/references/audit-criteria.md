@@ -103,15 +103,6 @@ Deduct points for:
 
 Tinder's own advice is at least five photos (platform advice, 2023). Don't reward filling slots with weak photos.
 
----------|-----------|
-| All 6 photo slots used | ☐ |
-| All photo prompts have text | ☐ |
-| All 3 written prompts filled | ☐ |
-| Bio/basics completed | ☐ |
-| Preferences set | ☐ |
-
-**Score:** Count of complete items × 2 = /10
-
 ---
 
 ## Signaling Analysis (15%)

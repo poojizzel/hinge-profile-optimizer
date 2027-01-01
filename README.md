@@ -1,9 +1,10 @@
-# Hinge Profile Optimizer for Claude Code, Codex, ChatGPT and Grok Bot
+# Dating Profile Optimizer
 
-**A research-backed Agent Skill for rebuilding a Hinge profile in about 45 minutes**
+**A research-backed Agent Skill for rebuilding a Tinder or Bumble profile in about 45 minutes**
 
-[![Release](https://img.shields.io/github/v/release/b1rdmania/hinge-profile-optimizer)](https://github.com/b1rdmania/hinge-profile-optimizer/releases/latest)
-[![Plugin checks](https://github.com/b1rdmania/hinge-profile-optimizer/actions/workflows/check-plugin-skill.yml/badge.svg)](https://github.com/b1rdmania/hinge-profile-optimizer/actions/workflows/check-plugin-skill.yml)
+> **Auf Deutsch:** Dieses Repository ist eine Anleitung, mit der eine KI wie Claude dein Tinder- oder Bumble-Profil verbessert: Bewertung, Interview, Fotos, Bio, Prompts, Einstellungen und die ersten vier Wochen. Die Anleitung selbst ist auf Englisch, die KI antwortet aber in deiner Sprache und schreibt deine Texte auf Deutsch. Zum Start lädst du Screenshots deines Profils hoch und schreibst: „Das ist für Bumble“ oder „Das ist für Tinder“. Die KI richtet sich dann nach den Regeln dieser App.
+
+[![Plugin checks](https://github.com/poojizzel/hinge-profile-optimizer/actions/workflows/check-plugin-skill.yml/badge.svg)](https://github.com/poojizzel/hinge-profile-optimizer/actions/workflows/check-plugin-skill.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 <p align="center">
@@ -14,19 +15,20 @@
 
 Everyone has something. The way they think, what they care about, their weird specific interests, how they show up for people, what makes them laugh.
 
-Most dating profiles bury this under generic prompts and bad photo choices.
+Most dating profiles bury this under generic bios and bad photo choices.
 
 This skill finds it and puts it where people can see it.
 
-It can audit profile screenshots, choose and order photos, interview you for better material, write prompts and captions in your voice, review settings, or diagnose weak match quality. Use the full process or ask for one part.
+It can audit profile screenshots, choose and order photos, interview you for better material, write a bio and prompt answers in your voice, review settings, or diagnose weak match quality. Use the full process or ask for one part.
 
-> Independent, unofficial project. Not affiliated with or endorsed by Hinge or Match Group.
+> Independent, unofficial project. Not affiliated with or endorsed by Tinder, Match Group or Bumble. This is a Tinder and Bumble adaptation of [b1rdmania/hinge-profile-optimizer](https://github.com/b1rdmania/hinge-profile-optimizer) (MIT).
 
 ## Start here
 
-1. Upload your current profile screenshots or candidate photos. Crop or blur names, workplaces, exact locations, children, and unrelated faces if they are not needed.
-2. Say what you want to change: more matches, better-fit matches, stronger photos, less generic prompts, or a complete rebuild.
-3. The skill will either start the full process or jump directly to the relevant phase.
+1. Say which app it is for: Tinder or Bumble. For both, you get a separate version for each.
+2. Upload your current profile screenshots or candidate photos. Crop or blur names, workplaces, exact locations, children, and unrelated faces if they are not needed.
+3. Say what you want to change: more matches, better-fit matches, stronger photos, a better bio, or a complete rebuild.
+4. The skill will either start the full process or jump directly to the relevant phase.
 
 ---
 
@@ -34,7 +36,7 @@ It can audit profile screenshots, choose and order photos, interview you for bet
 
 **45 minutes.**
 
-Not a quick fix. Not "5 tips for better prompts."
+Not a quick fix. Not "5 tips for a better bio."
 
 This is the full process: honest audit, proper interview, photo strategy, copy that sounds like you, settings cleanup, and help putting it live.
 
@@ -44,7 +46,7 @@ Whether you want a life partner, a good date, or something casual, the profile s
 
 ## This Isn't Copy-Paste Advice
 
-Most "profile tips" give you a template and send you on your way. Generic prompts, generic results.
+Most "profile tips" give you a template and send you on your way. Generic bio, generic results.
 
 This is a **structured 8-phase process** that actually gets to know you first:
 
@@ -55,8 +57,9 @@ This is a **structured 8-phase process** that actually gets to know you first:
 | [Discovery](references/discovery-questions.md) | The big interview - find what actually makes you *you* |
 | [Reality Check](SKILL.md#phase-3-reality-check) | Honest market math - who are you competing for? |
 | [Photos](references/photo-guidelines.md) | Evaluate, order, identify gaps |
-| [Copy](references/copy-principles.md) | Write prompts using *your* material, not templates |
-| [Settings](references/hinge-settings.md) | Optimize visibility, hide the clutter |
+| [Copy](references/copy-principles.md) | Write the bio and prompts using *your* material, not templates |
+| Bio and fields: [Tinder](references/tinder-bio-and-prompts.md), [Bumble](references/bumble-bio-and-prompts.md) | What the app offers, limits, structure, examples |
+| Settings: [Tinder](references/tinder-settings.md), [Bumble](references/bumble-settings.md) | Optimize visibility, hide the clutter |
 | [Implementation](SKILL.md#phase-7-implementation) | Put it live together |
 | [Algorithm](SKILL.md#phase-8-algorithm-strategy) | What to do in weeks 1-4 |
 
@@ -68,7 +71,7 @@ This is a **structured 8-phase process** that actually gets to know you first:
 
 This isn't vibes. It's grounded in published research from actual journals, data from dating platforms, and practical experience — and we're honest about which is which.
 
-**People decide fast, and mostly from photos.** Users spend seconds on a profile, and most of that time goes to photos (Brand et al., 2012). Photos drive the swipe. But on prompt-based apps like Hinge, text matters more than people assume — creative, original profiles are independently rated as more attractive, even controlling for photos (Fiore et al., 2008).
+**People decide fast, and mostly from photos.** Users spend seconds on a profile, and most of that time goes to photos (Brand et al., 2012). Photos drive the swipe. But text matters on Tinder too: male test profiles with a bio got about four times as many matches from women as those without (Tyson et al., 2016). And creative, original profiles are independently rated as more attractive, even controlling for photos (Fiore et al., 2008).
 
 **Specific language beats generic language.** This is one of the strongest findings. "Jazz Cafe on a weeknight" works better than "live music" — and we know why. Toma & Hancock (2012) found that specific, concrete language is a linguistic marker of honesty. Vague, abstract phrasing is a marker of deception. Readers pick up on this without knowing they're doing it. Separately, specific language creates a feeling of closeness — naming a real place puts someone there, while a category keeps them at arm's length (Trope & Liberman, 2010).
 
@@ -78,70 +81,36 @@ This isn't vibes. It's grounded in published research from actual journals, data
 
 **The market is unequal.** Bruch & Newman (2018), published in *Science Advances*, analyzed 200,000 users and found that desirability follows a power law. Most people pursue partners roughly 25% more desirable than themselves. The top profiles receive wildly disproportionate attention. This is why the skill focuses on differentiation and filtering rather than broad appeal — you're not trying to be liked by everyone.
 
-29 cited studies, platform data from Hinge and OkCupid, plus foundational work on signaling theory and self-disclosure. Every claim tagged with its evidence tier. Full citations in [`references/research-findings.md`](references/research-findings.md).
+29 cited studies, platform data from Tinder, Bumble and OkCupid, plus foundational work on signaling theory and self-disclosure. Claims are tagged by evidence tier. Full citations in [`references/research-findings.md`](references/research-findings.md).
 
 ---
 
 ## Install
 
-The repository keeps `SKILL.md` at the root for existing standalone installations and packages a self-contained copy under `skills/hinge-profile-optimizer/` for plugin hosts.
+The root `SKILL.md` and `references/` are the source. `skills/dating-profile-optimizer/` holds a self-contained copy for plugin hosts.
 
-### Codex
+The GitHub repository still has its original name, `hinge-profile-optimizer`, so the addresses below contain it.
 
-Install the standalone skill directly from GitHub:
+**Claude (web, desktop, project):** use this repository as project context, or add `SKILL.md` and the nine files under `references/` to the project. Then ask: *"Hilf mir, mein Bumble-Profil zu verbessern."* (or Tinder)
 
-```bash
-npx skills add b1rdmania/hinge-profile-optimizer --full-depth
-```
-
-Invoke `$hinge-profile-optimizer`, or ask Codex to audit or rebuild a Hinge profile.
-
-### ChatGPT and the OpenAI Plugins Directory
-
-The repository includes `.codex-plugin/plugin.json` for the Plugins Directory shared by ChatGPT and Codex. Once OpenAI approves and publishes the listing, install **Hinge Profile Optimizer** from the directory and start with screenshots, a photo set, or a request for a fresh profile.
-
-Until publication, the ZIP attached to the latest GitHub release can be uploaded through the [OpenAI plugin submission portal](https://platform.openai.com/apps-manage) by the verified publisher.
-
-### Claude Code
-
-Load it as a plugin from a local checkout:
+**Claude Code:**
 
 ```bash
+git clone https://github.com/poojizzel/hinge-profile-optimizer
 claude --plugin-dir ./hinge-profile-optimizer
 ```
 
-Existing personal-skill installations that point at the repository root continue to work.
+**Codex and other Agent Skills hosts:**
 
-### Grok Bot
-
-Paste this into a Grok Bot conversation:
-
-```
-Install the skill from https://github.com/b1rdmania/hinge-profile-optimizer. Read the repo's AGENTS.md for instructions.
+```bash
+npx skills add poojizzel/hinge-profile-optimizer --full-depth
 ```
 
-Check it under Settings > Plugins > Yours.
+**Grok Bot:** paste "Install the skill from https://github.com/poojizzel/hinge-profile-optimizer. Read the repo's AGENTS.md for instructions."
 
-### Grok Build
+The plugin contains instructions and research references only. It has no server, login, telemetry or data store.
 
-Grok Build reads Claude Code plugins and skills, so the Claude Code install works there too.
-
-### Claude Desktop or Claude.ai
-
-Download the repository and add `SKILL.md` plus the seven files under `references/` to project knowledge or the current conversation. Then ask: *“Help me optimise my Hinge profile.”*
-
-### SkillsMP
-
-The standalone skill is also listed on [SkillsMP](https://skillsmp.com/skills/b1rdmania-hinge-profile-optimizer-skill-md).
-
-## Plugin distribution
-
-- **Claude Code:** `.claude-plugin/plugin.json` exposes the packaged skill while the existing marketplace entry remains available.
-- **Codex and ChatGPT:** `.codex-plugin/plugin.json` exposes the same skill through a skills-only plugin.
-- **No account or service required:** the plugin contains instructions and research references only. It has no MCP server, authentication, telemetry, or external data store.
-- **Sensitive uploads:** users are encouraged to crop or blur identifying details and unrelated third-party faces before sharing profile screenshots or photos.
-
-Build and check the submission archive with:
+Check the bundle with:
 
 ```bash
 bash scripts/check-plugin-bundle.sh

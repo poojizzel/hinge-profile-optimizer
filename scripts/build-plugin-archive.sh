@@ -4,9 +4,9 @@ set -euo pipefail
 repo_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 manifest_version="$(python3 -c 'import json, pathlib, sys; print(json.loads(pathlib.Path(sys.argv[1]).read_text())["version"])' "$repo_root/.codex-plugin/plugin.json" 2>/dev/null || true)"
 version="${1:-$manifest_version}"
-archive="$repo_root/dist/hinge-profile-optimizer-$version.zip"
+archive="$repo_root/dist/dating-profile-optimizer-$version.zip"
 build_root="$(mktemp -d)"
-plugin_root="$build_root/hinge-profile-optimizer"
+plugin_root="$build_root/dating-profile-optimizer"
 
 cleanup() {
   rm -rf "$build_root"
@@ -24,9 +24,9 @@ mkdir -p "$plugin_root/.claude-plugin" "$plugin_root/.codex-plugin" "$plugin_roo
 cp "$repo_root/.claude-plugin/plugin.json" "$plugin_root/.claude-plugin/plugin.json"
 cp "$repo_root/.codex-plugin/plugin.json" "$plugin_root/.codex-plugin/plugin.json"
 cp -R "$repo_root/skills" "$plugin_root/skills"
-cp "$repo_root/assets/hinge-profile-logo.png" "$plugin_root/assets/hinge-profile-logo.png"
+cp "$repo_root/assets/dating-profile-logo.png" "$plugin_root/assets/dating-profile-logo.png"
 cp "$repo_root/README.md" "$repo_root/PRIVACY.md" "$repo_root/TERMS.md" "$repo_root/LICENSE" "$plugin_root/"
 
 rm -f "$archive"
-(cd "$build_root" && zip -qr "$archive" hinge-profile-optimizer)
+(cd "$build_root" && zip -qr "$archive" dating-profile-optimizer)
 echo "Built $archive"

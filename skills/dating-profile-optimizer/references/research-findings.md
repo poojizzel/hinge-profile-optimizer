@@ -5,7 +5,7 @@ What we know about dating app behavior, and where we know it from. This grounds 
 We're honest about the evidence quality throughout. Three tiers:
 
 - **Research** — Peer-reviewed, published in academic journals
-- **Platform data** — Published by dating apps themselves (Hinge, OkCupid, Tinder). Credible but self-reported and selectively disclosed
+- **Platform data** — Published by dating apps themselves (Tinder, Bumble, OkCupid). Credible but self-reported and selectively disclosed
 - **Conventional wisdom** — Widely accepted in the dating coaching space but not formally studied. May be right, but treat as informed opinion
 
 ---
@@ -16,11 +16,12 @@ The single most consistent finding across all dating app research: photos domina
 
 | Finding | Source | Evidence tier |
 |---------|--------|---------------|
-| Photos are the dominant factor in swipe decisions; bio text has minimal impact on right-swipe rates | Tyson et al. (2016), IEEE/ACM ASONAM | Research |
+| On Tinder, going from one to three photos raised a male test profile from 44 to 238 matches after four hours, and matches for a female one by about 37% | Tyson et al. (2016), IEEE/ACM ASONAM | Research |
 | Photos receive the majority of visual attention in dating profiles | Brand et al. (2012), *Computers in Human Behavior* | Research |
 | Profile photos serve as the primary impression management tool; users are strategic in photo selection | Ward (2017), *Information, Communication & Society* | Research |
 | Smiling faces are rated as more attractive and more trustworthy | Sedgewick et al. (2017), *Frontiers in Psychology* | Research |
-| Profiles with all photo slots filled receive significantly more engagement | Hinge blog/press data | Platform data |
+| Tinder advises using at least five photos | Tinder press release, December 2023 | Platform advice |
+| On Bumble, profiles with 6 photos are nearly twice as likely to get likes as those with 3 | Bumble help center, March 2026 | Platform data |
 | Photos were less accurate than text — profile text was a better predictor of the actual person than photos were | Hancock & Toma (2009), *Journal of Communication* | Research |
 
 **What this means:** First photo is the primary filter point. If it doesn't work, nothing else gets seen. But "10x impact" and "178% more matches from professional photos" — specific stats you'll see on dating advice blogs — are not from real studies. The directional finding is robust; the precise numbers are invented.
@@ -45,17 +46,18 @@ Sedgewick et al. (2017) found that smiling intensity affects both attractiveness
 
 ## Profile Text Actually Matters (More Than People Think)
 
-While photos dominate the initial swipe, text independently predicts attractiveness and significantly affects outcomes — especially on prompt-based apps like Hinge.
+While photos dominate the initial swipe, text independently predicts attractiveness and significantly affects outcomes, on Tinder too.
 
 | Finding | Source | Evidence tier |
 |---------|--------|---------------|
 | Profile text independently predicted attractiveness ratings beyond photos. Creative, original profiles rated as more intelligent, funnier, and more attractive | Fiore et al. (2008), *CHI 2008* (DOI: 10.1145/1357054.1357181) | Research |
 | Users with distinctive, creative self-presentation reported higher contact rates. Unique details serve as credibility signals because they're harder to fabricate | Ellison, Heino & Gibbs (2006), *JCMC* (DOI: 10.1111/j.1083-6101.2006.00020.x) | Research |
-| Users seeking serious relationships (Hinge's core audience) valued profile completeness and text quality more than users seeking casual encounters | Sumter et al. (2017), *Telematics and Informatics* (DOI: 10.1016/j.tele.2016.04.009) | Research |
+| Users seeking serious relationships valued profile completeness and text quality more than users seeking casual encounters | Sumter et al. (2017), *Telematics and Informatics* (DOI: 10.1016/j.tele.2016.04.009) | Research |
 | Securely attached individuals preferred apps that emphasised text and profiles (like Hinge, OkCupid) over purely photo-based apps, and responded more positively to profiles demonstrating authenticity and emotional availability through text | Chin, Edelstein & Vernon (2019), *Mobile Media & Communication* | Research |
-| Profiles with all prompts filled get significantly more engagement than those with empty or single-word answers | Hinge blog/press data | Platform data |
+| On Tinder, male test profiles with a bio averaged 69 matches from women, against 16 without one. Matches from men rose by about 58% | Tyson et al. (2016), IEEE/ACM ASONAM | Research |
+| Bios of 15-45 words work best | Tinder UK platform data, October 2022 | Platform data |
 
-**What this means:** On Hinge specifically, text matters more than on purely swipe-based apps. The prompt architecture forces structured self-presentation, and the research says creative, specific text measurably improves outcomes. The Chin et al. finding is particularly relevant: people using Hinge (a relationship-oriented, text-heavy app) are disproportionately the kind of people who actually read and respond to good text. You're writing for an audience that cares.
+**What this means:** Tinder is photo-driven, and part of the audience won't read much. But a bio is not decoration: the experiment by Tyson et al. ran on Tinder itself and found a large effect. The users who want something serious are also the ones who value text (Sumter et al., 2017). Keep it short, and write it for those who do read. The Tyson test used a few stock-photo profiles in London, so the direction is solid and the exact factor isn't.
 
 ---
 
@@ -164,7 +166,7 @@ Self-disclosure research builds on Altman & Taylor's (1973) Social Penetration T
 | Disclosure level | Example | Effect |
 |-----------------|---------|--------|
 | Moderate depth, high specificity | "I hate-watch Saturday Kitchen every week" | Creates connection without oversharing. Reveals personality through a specific detail. |
-| Breadth across topics | Humor + values + lifestyle across 3 prompts | Shows multiple dimensions — you're a whole person, not a one-note character |
+| Breadth across topics | Humor + values + lifestyle across bio, photos and interests | Shows multiple dimensions — you're a whole person, not a one-note character |
 | Controlled vulnerability | Admitting a guilty pleasure, a niche obsession | Builds perceived authenticity. Signals trust ("I'm sharing this with you") |
 | Too shallow | "I like music and food" | Boring, no connection. These are human universals, not personality markers |
 | Too deep | "Still recovering from my parents' divorce" | Violates stage-appropriate norms. Creates discomfort, not intimacy |
@@ -180,7 +182,7 @@ Whitty (2008) studied which profiles got the most responses and found that the w
 
 These three balances are useful guidelines for the copy creation phase. A prompt answer that's too self-promoting ("I run a seven-figure business") misses warmth. One that's too niche ("I collect vintage Soviet calculators") might miss appeal. The skill aims for the intersection.
 
-**What this means for the skill:** The discovery interview is designed to surface moderate-depth, high-specificity material across breadth of topics. That's not an accident — it maps to what self-disclosure research says works. The 150-character Hinge limit actually helps by forcing concision and preventing oversharing.
+**What this means for the skill:** The discovery interview is designed to surface moderate-depth, high-specificity material across breadth of topics. That's not an accident — it maps to what self-disclosure research says works. A bio of 15-45 words forces concision and prevents oversharing.
 
 ---
 
@@ -262,7 +264,7 @@ The dating app market is extremely unequal. Understanding this grounds the "real
 | Finding | Source | Evidence tier |
 |---------|--------|---------------|
 | Most users pursue partners ~25% more desirable than themselves. Desirability follows a power-law distribution — top profiles receive 10-100x the messages of median profiles | Bruch & Newman (2018), *Science Advances* (DOI: 10.1126/sciadv.aap9815) | Research |
-| Top 10% of male profiles received ~58% of all female likes. Women were 7x more selective than men | Tyson et al. (2016), IEEE/ACM ASONAM | Research |
+| On Tinder, male test profiles matched with about 0.6% of the users they liked, female ones with about 10.5% (lower bounds) | Tyson et al. (2016), IEEE/ACM ASONAM | Research |
 | Strong homophily effects — people preferentially contact those similar on education, cultural tastes, lifestyle markers. Specific cultural references function as sorting mechanisms | Fiore & Donath (2005), *CHI Extended Abstracts* | Research |
 | Users with more "desirable" profiles were significantly more selective and more sensitive to profile quality indicators including text quality and specificity | Hitsch, Hortacsu & Ariely (2010) | Research |
 
@@ -278,14 +280,14 @@ Bruch & Newman (2018) — published in *Science Advances*, one of the highest-im
 This isn't depressing — it's strategically useful. It means:
 
 1. **Volume is the wrong strategy.** You can't out-swipe the power law. Sending more likes doesn't help if you're not memorable.
-2. **Profile quality determines your tier.** The algorithm sorts people into visibility tiers based on engagement signals. A better profile moves you up. This has compounding effects.
+2. **Profile quality has compounding effects.** Tinder says it adjusts recommendations to how often a profile is Liked or Noped. The details aren't public.
 3. **The right 30-50 people matter more than 1,000 random ones.** Filtering and differentiation beat broad appeal.
 
 ### What quality matches look for
 
 Hitsch et al. (2010) found that users with the most desirable profiles were significantly more selective — and more sensitive to profile quality indicators. They noticed text quality, specificity, and evidence of cultural engagement at higher rates than average users.
 
-**What this means:** The people you're trying to attract are the people who are most likely to read your prompts, notice the difference between specific and generic, and appreciate well-crafted text. Optimizing your profile isn't just about getting past the initial filter — it's about impressing the people who are actually paying attention.
+**What this means:** The people you're trying to attract are the people who are most likely to read your bio, notice the difference between specific and generic, and appreciate well-crafted text. Optimizing your profile isn't just about getting past the initial filter — it's about impressing the people who are actually paying attention.
 
 ### Homophily: why cultural specificity is a strategy
 
@@ -297,32 +299,27 @@ This is why specific cultural references ("Jazz Cafe on a weeknight," "Brutalist
 
 ## Algorithm & Engagement
 
-What's known about how Hinge's algorithm works, and what's speculation.
+What's known about how recommendations work, and what's speculation. The table is about Tinder. Bumble publishes less; see `bumble-settings.md`.
 
 | Finding | Source | Evidence tier |
 |---------|--------|---------------|
-| Likes with comments are significantly more likely to lead to conversations than bare likes | Hinge press/blog data (circa 2018-2019) | Platform data |
-| "Most Compatible" matches are significantly more likely to result in dates (Hinge claims 8x) | Hinge press release, 2018, announcing Most Compatible feature. Uses Gale-Shapley algorithm | Platform data |
-| Hinge's algorithm rewards: profile completeness, engagement quality, response rate, activity consistency | Hinge blog/press, various | Platform data |
+| Being active, and active at the same time as others, is the most important factor | Tinder, Powering Tinder | Platform data |
+| Age, distance, gender preferences and location form the base | Tinder, Powering Tinder | Platform data |
+| Likes and Nopes, interests, lifestyle descriptions and anonymised photo cues adjust recommendations | Tinder, Powering Tinder | Platform data |
+| Tinder no longer uses an Elo score | Tinder, Powering Tinder | Platform data |
 
-### Why comments work (research context)
+### Why a specific first message works (research context)
 
-The Hinge data on comments beating bare likes isn't just a platform quirk — it's explained by signaling theory. Donath (2007) established that signals requiring more effort are more credible. A comment requires reading the profile, finding something to respond to, and crafting a message. A bare like requires one tap. The comment is a costly signal; the bare like is cheap.
+Donath (2007) established that signals requiring more effort are more credible. A first message that picks up a detail required reading the profile. "Hey" required nothing. In Tyson et al. (2016), the median first message from men on Tinder was 12 characters long, so a specific sentence already stands out.
 
-OkCupid's data (Rudder, *Dataclysm*, 2014) showed the same pattern from the other side: messages referencing specific profile content had reply rates 30-40% higher than generic openers ("Hey" / "What's up?"). Specificity signals genuine interest.
+OkCupid's data (Rudder, *Dataclysm*, 2014) points the same way: messages referencing specific profile content had reply rates 30-40% higher than generic openers.
 
-### Algorithmic tiering
+### What we can infer but can't prove
 
-While Hinge hasn't published details of its algorithm, all major dating apps use some form of desirability-based sorting. Tinder historically used an Elo rating system (adapted from chess) that ranked users by desirability based on who swiped right on them. High-Elo users were shown to other high-Elo users, creating de facto tiers.
-
-Hinge has stated they moved beyond simple attractiveness ranking, but their algorithm still factors in engagement signals — profile completeness, comment rate, response speed, activity consistency. The practical implication: everything you do on the app affects who sees your profile. A better profile gets better engagement gets shown to better matches. It compounds.
-
-**What we can infer but can't prove:**
-- Incomplete profiles likely get deprioritised (Hinge nudges completion in-app; all recommendation systems reward complete data)
-- Response rate likely affects visibility (standard in recommendation systems, but Hinge hasn't confirmed specifics)
-- Daily activity likely keeps profiles visible (common across dating apps, but specifics are proprietary)
-
-**The "10-20% like rate sweet spot"** — this is **conventional wisdom** from dating coaches. No published data confirms this specific number. The principle (being somewhat selective signals quality) is plausible but unverified.
+- Tinder replaced its Elo score with a system based on Likes, Nopes and profile content. A better profile probably still compounds, but the weights aren't public.
+- Liking everybody probably makes recommendations worse, because it says nothing about taste.
+- There is no published ideal like rate. "10-20%" is **conventional wisdom** from dating coaches.
+- "Shadowbans" and a boost for new accounts are widely reported by users and unconfirmed by Tinder.
 
 ---
 
@@ -363,7 +360,7 @@ Several findings show gender-specific patterns that affect strategy.
 
 | Finding | Source | Evidence tier |
 |---------|--------|---------------|
-| Women were 7x more selective than men in swiping | Tyson et al. (2016) | Research |
+| Women were far more selective than men on Tinder: in a questionnaire, 59% of women but 9% of men said they like 10% of profiles or fewer | Tyson et al. (2016) | Research |
 | Women valued humor production in men; men valued humor appreciation in women | Bressler & Balshine (2006) | Research |
 | The effect of creative/original profile text on attractiveness was stronger for women evaluating men's profiles | Fiore et al. (2008) | Research |
 | Women's desirability peaked earlier in the dataset; men's desirability peaked later | Bruch & Newman (2018) | Research |
@@ -373,9 +370,9 @@ Several findings show gender-specific patterns that affect strategy.
 
 These are population-level patterns, not rules for individuals. But they have strategic implications:
 
-**For men's profiles:** Text quality matters more because (a) women are more selective and actually read profiles, and (b) creative text has a stronger effect on women's attractiveness ratings. Demonstrated humor (actually being funny) is more effective than signaling you appreciate humor. Photo quality is table stakes — the text is where differentiation happens.
+**For men's profiles:** Text quality matters more because (a) women are more selective, and matches from women rose about fourfold with a bio in Tyson et al. (2016), and (b) creative text has a stronger effect on women's attractiveness ratings. Demonstrated humor (actually being funny) is more effective than signaling you appreciate humor. Photo quality is table stakes — the text is where differentiation happens.
 
-**For women's profiles:** The competition for attention is lower (men are less selective), but the competition for *quality* attention is real. Profiles that demonstrate personality and specificity attract more thoughtful engagement — comments instead of bare likes, which leads to better conversations.
+**For women's profiles:** The competition for attention is lower (men are less selective), but the competition for *quality* attention is real. Profiles that demonstrate personality and specificity attract more thoughtful first messages, which leads to better conversations.
 
 **For everyone:** The specificity and signaling findings apply across the board. Individual variation within genders is far larger than the average differences between genders. The core strategy — find what's unique, be specific, show don't tell — works regardless.
 
@@ -391,7 +388,7 @@ How much to write — the research says moderate length with high information de
 | Longer profiles (up to a point) correlated with more contacts, but extremely long profiles saw decline | Hitsch et al. (2010) | Research |
 | Profiles between 100-200 words performed best for women; 100-300 for men. Under 50 and over 500 both underperformed | OkCupid/OkTrends data; Rudder, *Dataclysm* (2014) | Platform data |
 
-**The Hinge constraint:** 3 prompts × 150 characters = 450 characters max. The architecture enforces concision. The research says: use all the space, but make every word count. Hinge's character limit is actually well-designed — it sits in the sweet spot where you have enough room to show personality but not enough to ramble.
+**On Tinder and Bumble:** the figures above come from desktop-era sites with long profiles. For Tinder, use the platform's own 15-45 words. For Bumble, its own one to three sentences within 300 characters. The bio field holds more (500 characters is widely reported), but filling it isn't the goal.
 
 ---
 
@@ -405,9 +402,9 @@ Drawing across the full research base, these qualities consistently improve dati
 | Demonstrated personality ("show don't tell") | **Strong** (multiple studies + theory) | Gibbs et al. (2006); Donath (2007); Walther (1996) | Copy principles: costly vs cheap signals |
 | Humor/wit | **Strong** (multiple studies) | McGee & Shevlin (2009); Bressler & Balshine (2006); Greengross & Miller (2011) | Copy principles: balance edge with warmth |
 | Authenticity cues | **Strong** (Toma & Hancock research program) | Toma & Hancock (2010, 2012); Hancock & Toma (2009) | Philosophy: status affirming, not status fixing |
-| Profile completeness | **Moderate-strong** (research + platform data) | Fiore et al. (2008); Hinge data; Sumter et al. (2017) | Audit criteria: completeness weighting |
+| Profile completeness | **Moderate-strong** (research + platform data) | Fiore et al. (2008); Tyson et al. (2016); Sumter et al. (2017) | Audit criteria: completeness weighting |
 | Warmth signals | **Moderate-strong** | Whitty (2008); self-disclosure research | Copy principles: warmth markers |
-| Conversation hooks | **Moderate** (mostly platform data) | OkCupid data; Hinge comment data | Copy principles: every element = conversation hook |
+| Conversation hooks | **Moderate** (mostly platform data) | OkCupid data | Copy principles: every element = conversation hook |
 | Unique/memorable content | **Moderate-strong** | Fiore et al. (2008); Ellison et al. (2006); von Restorff effect | Audit criteria: generic phrase penalties |
 | Balanced self-disclosure | **Strong** (foundational theory) | Gibbs et al. (2006); Altman & Taylor (1973); Whitty (2008) | Discovery interview design |
 | Cultural specificity / filtering | **Moderate** | Fiore & Donath (2005); homophily research | Copy principles: filter in AND filter out |
@@ -428,7 +425,7 @@ Drawing across the full research base, these qualities consistently improve dati
 8. Bressler, E.R. & Balshine, S. (2006). "The Influence of Humor on Desirability." *Evolution and Human Behavior*, 27(1), 29-39. DOI: 10.1016/j.evolhumbehav.2005.04.005
 9. Donath, J. (2007). "Signals in Social Supernets." *JCMC*, 13(1), 231-251.
 10. Hitsch, G.J., Hortacsu, A. & Ariely, D. (2010). "What Makes You Click?" *Quantitative Marketing and Economics*, 8(4), 393-427. DOI: 10.1007/s11129-010-9088-6
-11. Tyson, G. et al. (2016). "A First Look at User Activity on Tinder." IEEE/ACM ASONAM.
+11. Tyson, G. et al. (2016). "A First Look at User Activity on Tinder." IEEE/ACM ASONAM. [arXiv:1607.01952](https://www.arxiv.org/pdf/1607.01952)
 12. Sharabi, L.L. & Caughlin, J.P. (2017). "What Predicts First Date Success?" *Personal Relationships*, 24(2), 370-391. DOI: 10.1111/pere.12188
 13. Sumter, S.R., Vandenbosch, L. & Ligtenberg, L. (2017). "Love Me Tinder." *Telematics and Informatics*, 34(1), 67-78. DOI: 10.1016/j.tele.2016.04.009
 14. Walther, J.B. (1996). "Computer-Mediated Communication: Impersonal, Interpersonal, and Hyperpersonal." *Communication Research*, 23(1), 3-43.
@@ -450,9 +447,11 @@ Drawing across the full research base, these qualities consistently improve dati
 
 ### Platform & Industry Data
 
-- Hinge press releases and blog posts (2018-2022) — comments vs likes, Most Compatible, profile completeness
+- Tinder, [Powering Tinder: The Method Behind Our Matching](https://www.help.tinder.com/hc/en-us/articles/7606685697037-Powering-Tinder-The-Method-Behind-Our-Matching) — what recommendations use
+- Tinder UK press release, ["A masterpiece in dating"](https://uk.tinderpressroom.com/A-masterpiece-in-dating-Tinder-imagines-profiles-using-iconic-paintings-to-show-that-words-are-as-important-as-pictures) (2023) — bio length, Relationship Goals, survey on turn-offs, Photo Verification
+- Tinder UK press release, ["Peak dating season"](https://uk.tinderpressroom.com/2023-12-21-Peak-dating-season-is-coming,-and-heres-how-you-can-make-the-most-of-it,-according-to-Tinder) (December 2023) — at least five photos
+- Bumble, [What Bumble data says about adding photos](https://support.bumble.com/hc/en-us/articles/34750297130397-Here-s-what-Bumble-data-says-about-adding-photos) (March 2026) and [Standing out on Bumble](https://support.bumble.com/hc/en-us/articles/28938370080925-Standing-out-on-Bumble) (December 2026)
 - OkCupid/OkTrends blog; Rudder, C. (2014). *Dataclysm*. Crown — messaging data, profile length, specificity effects
-- Hinge "Most Compatible" feature launch (2018) — Gale-Shapley algorithm, 8x claim
 
 ### Foundational Theory
 
@@ -480,11 +479,11 @@ The discovery phase asks a lot of seemingly random questions — guilty pleasure
 
 ### Why the audit scores the way it does
 
-Photos weighted at 40%, prompts at 30%, completeness at 15%, signaling at 15%. These aren't sacred numbers, but they reflect what research says matters:
+Photos weighted at 50%, bio and prompts at 25%, completeness at 10%, signaling at 15%. These aren't sacred numbers, but they reflect what research says matters:
 
-- **Photos first** because every study confirms they dominate the initial decision (Tyson et al., 2016; Brand et al., 2012). A profile with excellent text and bad photos won't get read. Photos are the gatekeeper.
+- **Photos first** because they get most of the visual attention (Brand et al., 2012) and strongly affected matches on Tinder (Tyson et al., 2016). A profile with excellent text and bad photos won't get read. Photos are the gatekeeper.
 
-- **Prompts heavily weighted** because on Hinge, text matters more than on other apps (Sumter et al., 2017; Chin et al., 2019). The people using Hinge skew toward wanting substance. The prompts are where differentiation happens.
+- **Bio and prompts at a quarter** because Tinder is more visual than prompt-based apps, but a missing bio cost test profiles most of their matches (Tyson et al., 2016). Among people with good photos, text is where differentiation happens.
 
 - **Completeness matters** because incomplete profiles signal low effort (a cheap signal of low investment), get algorithmically deprioritised, and miss opportunities. Fiore et al. (2008) found profile completeness correlated with perceived attractiveness.
 
@@ -498,13 +497,13 @@ Every copy principle maps to research:
 
 - **"Being nice about Timothée Chalamet" > "I have dark humor"** — costly signal vs cheap signal (Donath, 2007). Central-route processing vs peripheral (Petty & Cacioppo, 1986). Demonstrating vs claiming (Gibbs et al., 2006).
 
-- **Conversation hooks in every prompt** — OkCupid data shows specific references get 30-40% more responses. A prompt someone can't respond to is a wasted prompt.
+- **At least one conversation hook in every bio** — OkCupid data shows specific references get 30-40% more responses. A bio nobody can respond to is wasted.
 
 - **Filter in AND filter out** — homophily research (Fiore & Donath, 2005) shows people seek similarity. Cultural specificity attracts compatible matches and repels incompatible ones. In a power-law market (Bruch & Newman, 2018), this is the right strategy.
 
 - **Balance edge with warmth** — humor signals intelligence (McGee & Shevlin, 2009) but pure edge reads as bitter. Whitty (2008) found the best profiles balance self-promotion with warmth, distinctiveness with appeal.
 
-- **150 characters, every word earns its place** — Fiore et al. (2008) and Hitsch et al. (2010) both found moderate length with high density outperforms both extremes. Hinge's character limit enforces this naturally.
+- **Short bios, every word earns its place** — Fiore et al. (2008) and Hitsch et al. (2010) both found moderate length with high density outperforms both extremes. Tinder's and Bumble's own advice points the same way.
 
 ### Why the reality check matters
 
@@ -522,7 +521,7 @@ Most profile advice ends with "here's a document, good luck." We stay for implem
 
 - **Friction kills follow-through.** If someone has to come back later to implement changes, the probability drops dramatically. Doing it together, in the moment, while the rationale is fresh, gets it done.
 
-- **Order matters.** Photo sequence, prompt placement, which photo gets which caption — these details affect how the profile reads as a whole. It's not just about individual elements; it's about the story the profile tells when someone scrolls through it.
+- **Order matters.** Photo sequence, the first line of the bio, which interests come first — these details affect how the profile reads as a whole. It's not just about individual elements; it's about the story the profile tells when someone scrolls through it.
 
 - **The algorithm recalibrates.** When you change a profile significantly, the algorithm needs time to learn the new version. Understanding this prevents the "I changed everything and nothing happened in 24 hours" panic.
 
@@ -532,9 +531,9 @@ Most profile advice ends with "here's a document, good luck." We stay for implem
 
 **Replication and recency:** Some older studies (pre-2015) were conducted on desktop dating sites, not mobile apps. User behaviour has evolved. However, the core psychological mechanisms (signaling, self-disclosure, construal level) are robust and platform-independent.
 
-**Platform specificity:** Hinge's prompt-based architecture (3 prompts, 150 characters each) creates a different environment from free-form bio platforms. The constraints actually help — forced brevity plus the prompt frame naturally pushes toward the patterns research supports (specificity, hooks, show-don't-tell).
+**Platform specificity:** Only a few of these studies looked at Tinder (Tyson et al., 2016; Sumter et al., 2017; Ward, 2017). None looked at Bumble. The rest transfer by principle, not by number. Tinder's free-form bio gives no frame, so structure has to come from the writer.
 
-**Photo dominance:** Every study that compared photo impact to text impact found photos dominant. Text matters, but it matters *conditional on photos clearing the initial threshold*. Profile text optimisation is the second-highest-leverage intervention after photo quality.
+**Photo dominance:** Photos get most of the attention. Text matters, but it matters *conditional on photos clearing the initial threshold*. Profile text optimisation is the second-highest-leverage intervention after photo quality.
 
 **Individual variation:** Gender patterns, age effects, and cultural differences exist at the population level. Individual variation within any group is far larger than the average difference between groups. Use the research as a starting point, not a prescription.
 
@@ -543,5 +542,7 @@ Most profile advice ends with "here's a document, good luck." We stay for implem
 ## A Note on Evidence
 
 Earlier versions of this document cited specific statistics ("10x impact," "178% more matches," "78% turn-off") attributed to sources that either don't exist as published research or are commercial blogs presenting marketing data as studies. We've replaced those with honestly sourced findings.
+
+This Tinder version also corrected claims attributed to Tyson et al. (2016) that the paper doesn't support: that bio text has minimal impact, that the top 10% of men get 58% of likes, and that women are 7x more selective. The other citations were carried over from the Hinge version and not all re-checked.
 
 The advice in this skill is directionally consistent with what the research shows. Where we cite specific numbers, we name the actual source. Where the evidence is conventional wisdom rather than formal research, we say so. The goal is to be useful and honest, not to inflate credibility with fake precision.

@@ -4,20 +4,24 @@ Use this framework to evaluate existing profiles. Score each category, identify 
 
 ---
 
+**Name the app first.** The weights are the same for Tinder and Bumble, but the text and completeness tables differ. Don't compare scores between the two apps.
+
+---
+
 ## Overall Scoring
 
 | Category | Weight | What to Assess |
 |----------|--------|----------------|
-| Photos | 40% | Quality, variety, first photo, red flags |
-| Prompts | 30% | Completion, specificity, hooks, personality |
-| Completeness | 15% | All slots filled, all prompts answered |
+| Photos | 50% | Quality, variety, first photo, red flags |
+| Bio and prompts | 25% | Present, length, first line, specificity, hooks |
+| Completeness | 10% | Enough photos, bio, interests, Relationship Goals |
 | Signaling | 15% | What the profile actually communicates |
 
-**Why these weights:** Photos are weighted highest because research consistently shows they dominate swipe decisions (Tyson et al., 2016; Brand et al., 2012). Prompts at 30% reflects that on prompt-based apps like Hinge, text independently predicts attractiveness beyond photos (Fiore et al., 2008) and matters more to users seeking serious relationships (Sumter et al., 2017). Completeness is weighted because incomplete profiles likely get algorithmically deprioritized (platform data) and signal low effort — a cheap signal that repels quality matches (Donath, 2007). The exact percentages are a practical framework, not from a specific study.
+**Why these weights:** On both apps people see a full-screen photo first and swipe on the whole profile, so photos weigh half. Text still counts: in Tyson et al. (2016), male test profiles on Tinder got about four times as many matches from women with a bio as without one, and one photo did far worse than three. Creative text also predicts attractiveness beyond photos (Fiore et al., 2008). There is no comparable experiment for Bumble, so the same split is an assumption there. The exact percentages are a practical framework, not from a specific study.
 
 ---
 
-## Photo Evaluation (40%)
+## Photo Evaluation (50%)
 
 ### First Photo (Most Critical)
 | Criteria | Score |
@@ -28,7 +32,7 @@ Use this framework to evaluate existing profiles. Score each category, identify 
 | Solo (not group) | /1 |
 | Not a selfie | /1 |
 | Clean background | /1 |
-| Eye contact with camera | /1 |
+| Works in a tall full-screen crop | /1 |
 | **First Photo Total** | **/10** |
 
 ### Photo Mix Assessment
@@ -55,34 +59,38 @@ Use this framework to evaluate existing profiles. Score each category, identify 
 
 ---
 
-## Prompt Evaluation (30%)
+## Bio and Prompt Evaluation (25%)
 
-### Completion Check
-| Slot | Filled? | Has Text? |
-|------|---------|-----------|
-| Photo 1 prompt | ☐ | ☐ |
-| Photo 2 prompt | ☐ | ☐ |
-| Photo 3 prompt | ☐ | ☐ |
-| Photo 4 prompt | ☐ | ☐ |
-| Photo 5 prompt | ☐ | ☐ |
-| Photo 6 prompt | ☐ | ☐ |
-| Written prompt 1 | ☐ | ☐ |
-| Written prompt 2 | ☐ | ☐ |
-| Written prompt 3 | ☐ | ☐ |
-
-**Completion rate:** ___/9 (should be 9/9)
-
-### Quality Assessment (Each Prompt)
+### Tinder: Bio
 
 | Criteria | Points |
 |----------|--------|
-| Specific (not generic) | +2 |
-| Creates conversation hook | +2 |
-| Shows personality | +2 |
-| Filters for right people | +1 |
-| Appropriate length | +1 |
-| Memorable/unique | +2 |
-| **Max per prompt** | **/10** |
+| First line works alone | /2 |
+| Specific (not generic) | /2 |
+| Easy conversation hook | /2 |
+| Shows personality, with some warmth | /2 |
+| 15-45 words, readable line breaks, correct spelling | /1 |
+| Memorable: nobody else could have written it | /1 |
+| **Bio Total** | **/10** |
+
+**No bio = 0 points, and always one of the three top fixes.**
+
+### Tinder: Prompts (only if the user's app offers them)
+
+Judge each answer: Is it specific? Does it give someone something to say? Does it add something the bio doesn't? Good prompts can lift the bio score by up to 1 point (maximum 10). If the app has no prompts, never deduct for it.
+
+### Bumble: Bio and Three Prompts
+
+| Criteria | Points |
+|----------|--------|
+| Bio: strong first line, specific, under 300 characters | /3 |
+| Prompts: specific answers, one concrete scene each | /3 |
+| At least one easy thing to reply to | /2 |
+| Four different topics, no repetition | /1 |
+| Prompt and answer read as one correct sentence, spelling | /1 |
+| **Total** | **/10** |
+
+An empty bio gets 0 of its 3 points, and an empty prompt costs 1 of the 3 prompt points. Praise from the app itself ("great answer") is not evidence.
 
 ### Generic Phrase Penalties
 Deduct points for:
@@ -98,17 +106,35 @@ Deduct points for:
 
 ---
 
-## Completeness (15%)
+## Completeness (10%)
 
-| Element | Complete? |
-|---------|-----------|
-| All 6 photo slots used | ☐ |
-| All photo prompts have text | ☐ |
-| All 3 written prompts filled | ☐ |
-| Bio/basics completed | ☐ |
-| Preferences set | ☐ |
+### Tinder
 
-**Score:** Count of complete items × 2 = /10
+| Element | Points |
+|---------|--------|
+| At least 5 good photos | /3 |
+| Bio filled in | /3 |
+| Interests chosen on purpose | /1 |
+| Relationship Goals set | /1 |
+| Useful lifestyle tags or job filled in | /1 |
+| Photo Verification considered (a deliberate no also counts) | /1 |
+| **Total** | **/10** |
+
+Tinder's own advice is at least five photos (platform advice, 2023). Don't reward filling slots with weak photos.
+
+### Bumble
+
+| Element | Points |
+|---------|--------|
+| 6 good photos (4-5: 2 points, 2-3: 1 point) | /3 |
+| All three prompts answered (1 point each) | /3 |
+| Bio filled in | /1 |
+| Interests chosen on purpose | /1 |
+| Looking for set | /1 |
+| Useful details filled in, verification considered | /1 |
+| **Total** | **/10** |
+
+Bumble reports that profiles with 6 photos get clearly more likes than those with 3 (platform data, 2026).
 
 ---
 
@@ -136,7 +162,7 @@ This section uses signaling theory (Donath, 2007) — the idea that some profile
 
 | Cheap Signals (Problematic) | Present? | Notes |
 |-----------------------------|----------|-------|
-| Low effort (empty prompts, basic selfies) | ☐ | Signals low investment in finding someone |
+| Low effort (empty bio, basic selfies) | ☐ | Signals low investment in finding someone |
 | Vague/generic claims ("love to laugh") | ☐ | Anyone can say this — zero information |
 | Hiding (sunglasses, heavy filters, no full body) | ☐ | Signals deception, even if unintentional |
 | Inconsistent tone | ☐ | Confuses the reader about who this person is |
@@ -168,9 +194,9 @@ This matters more than most people realise. Bruch & Newman (2018) found that att
 
 | Category | Weight | Score | Weighted |
 |----------|--------|-------|----------|
-| Photos | 40% | /10 | |
-| Prompts | 30% | /10 | |
-| Completeness | 15% | /10 | |
+| Photos | 50% | /10 | |
+| Bio and prompts | 25% | /10 | |
+| Completeness | 10% | /10 | |
 | Signaling | 15% | /10 | |
 | **Total** | | | **/10** |
 

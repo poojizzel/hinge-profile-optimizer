@@ -6,7 +6,7 @@ What makes profile copy work, with annotated examples. These principles aren't j
 
 ## The Core Idea
 
-On Tinder, "copy" means the bio first, then prompts if the app offers them, and interests. Limits and bio structure are in `tinder-bio-and-prompts.md`.
+On Tinder, "copy" means the bio first, then prompts if the app offers them. On Bumble it means a short bio and three prompts, planned as a set. Limits and structure are in `tinder-bio-and-prompts.md` and `bumble-bio-and-prompts.md`. The principles below apply to both.
 
 Profile copy should:
 1. Show who they actually are (not who they think they should be)
@@ -14,7 +14,7 @@ Profile copy should:
 3. Attract the right people AND repel the wrong ones (filtering)
 4. Be memorable (stand out from thousands of generic profiles)
 
-**The research basis:** Creative, original profiles are independently rated as more intelligent, funnier, and more attractive — even controlling for photos (Fiore et al., 2008). Tinder is more photo-driven than prompt-based apps, but text still moves the result: in an experiment on Tinder itself, male profiles with a bio got about four times as many matches from women as those without (Tyson et al., 2016). And in a market where top profiles receive 10-100x the attention of median ones (Bruch & Newman, 2018), differentiation is survival.
+**The research basis:** Creative, original profiles are independently rated as more intelligent, funnier, and more attractive — even controlling for photos (Fiore et al., 2008). Swipe apps are photo-driven, but text still moves the result: in an experiment on Tinder itself, male profiles with a bio got about four times as many matches from women as those without (Tyson et al., 2016). And in a market where top profiles receive 10-100x the attention of median ones (Bruch & Newman, 2018), differentiation is survival.
 
 ---
 
@@ -40,7 +40,7 @@ Generic statements are forgettable and say nothing. Specific details show person
 
 The bio and every prompt answer should make it easy for someone to start a conversation.
 
-**Why this works (research):** OkCupid's data (Rudder, *Dataclysm*, 2014) showed that messages referencing specific profile content had reply rates 30-40% higher than generic openers. The mechanism is simple: a line that gives someone something to say gets a first message, and a closed statement doesn't. On Tinder nobody can comment on a single photo or line, so after the match your bio is the best material they have.
+**Why this works (research):** OkCupid's data (Rudder, *Dataclysm*, 2014) showed that messages referencing specific profile content had reply rates 30-40% higher than generic openers. The mechanism is simple: a line that gives someone something to say gets a first message, and a closed statement doesn't. Most conversations start after the match, and then your text is the best material they have.
 
 **Good hooks invite:**
 - Questions ("Wait, why do you hate him?")
@@ -116,7 +116,7 @@ Stating a quality is weak. Demonstrating it is strong.
 
 ## Annotated Examples
 
-The examples are lines that work as a prompt answer or inside a bio. The prompt wording shows the idea; it is not a list of what Tinder offers. For whole bios and German examples, see `tinder-bio-and-prompts.md`.
+The examples are lines that work as a prompt answer or inside a bio. The prompt wording shows the idea; it is not a list of what Tinder or Bumble offers. For whole bios and German examples, see the file for the app.
 
 ### Example 1: The Opinion Hook
 
@@ -258,6 +258,8 @@ The examples are lines that work as a prompt answer or inside a bio. The prompt 
 
 ## Length
 
-Bio: 15-45 words (Tinder's recommendation). Prompt answers: one short sentence or two.
+- **Tinder:** bio 15-45 words (Tinder's recommendation)
+- **Bumble:** bio one to three sentences, at most 300 characters
+- **Prompt answers:** one short sentence or two; check the counter in the app
 
 Every word must earn its place. Cut ruthlessly.

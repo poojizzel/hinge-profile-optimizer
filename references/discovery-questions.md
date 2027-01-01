@@ -18,7 +18,7 @@ The questions below look random. They're not. The interview is designed around w
 
 ---
 
-**On Tinder this feeds a short text.** The bio has room for two or three details, so go for the few strongest ones rather than full coverage. The rest is useful for choosing photos and interests, and for later conversations.
+**This feeds a short text.** A Tinder bio has room for two or three details. Bumble needs about four, one each for the bio and the three prompts, on different topics. So go for the few strongest ones rather than full coverage. The rest is useful for choosing photos and interests, and for later conversations.
 
 ---
 
@@ -129,10 +129,10 @@ Before diving in:
 - What are you actually looking for?
 - Serious relationship, casual, open to seeing?
 - What does "serious relationship" look like to you?
-- Which Relationship Goal would you honestly pick on Tinder?
+- Which option would you honestly pick in the app (Relationship Goals on Tinder, Looking for on Bumble)?
 
 **What's gone wrong:**
-- What's been frustrating about Tinder and other dating apps?
+- What's been frustrating about Tinder, Bumble or other dating apps? Is it different from app to app?
 - Is the problem too few matches, the wrong matches, or chats that die?
 - What's the pattern with people you've matched with?
 - What are you trying to avoid?
@@ -245,6 +245,12 @@ Use this to capture findings:
 1. First line of the bio:
 2. Warmth or contrast:
 3. Closing hook:
+
+## Bumble: one topic each
+- Bio:
+- Prompt 1:
+- Prompt 2:
+- Prompt 3:
 
 ## Better shown in a photo or as an interest
 -

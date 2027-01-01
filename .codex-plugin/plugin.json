@@ -1,7 +1,7 @@
 {
-  "name": "tinder-profile-optimizer",
+  "name": "dating-profile-optimizer",
   "version": "2.0.0",
-  "description": "Research-backed Tinder profile audits, photo strategy, bio writing, settings review, and implementation support.",
+  "description": "Research-backed Tinder and Bumble profile audits, photo strategy, bio writing, settings review, and implementation support.",
   "author": {
     "name": "b1rdmania",
     "url": "https://github.com/b1rdmania"
@@ -11,15 +11,16 @@
   "license": "MIT",
   "keywords": [
     "tinder",
+    "bumble",
     "dating-profile",
     "profile-writing",
     "photo-selection"
   ],
   "skills": "./skills/",
   "interface": {
-    "displayName": "Tinder Profile Optimizer",
+    "displayName": "Dating Profile Optimizer",
     "shortDescription": "Research-backed profile feedback and rewriting.",
-    "longDescription": "Build a more distinctive and honest Tinder profile through screenshot audits, photo selection, conversational discovery, bio writing, settings review, and implementation support.",
+    "longDescription": "Build a more distinctive and honest Tinder or Bumble profile through screenshot audits, photo selection, conversational discovery, bio writing, settings review, and implementation support.",
     "developerName": "b1rdmania",
     "category": "Entertainment",
     "capabilities": [
@@ -27,15 +28,15 @@
       "Write"
     ],
     "brandColor": "#FF4D6D",
-    "composerIcon": "./assets/tinder-profile-logo.png",
-    "logo": "./assets/tinder-profile-logo.png",
+    "composerIcon": "./assets/dating-profile-logo.png",
+    "logo": "./assets/dating-profile-logo.png",
     "websiteURL": "https://github.com/poojizzel/hinge-profile-optimizer",
     "privacyPolicyURL": "https://github.com/poojizzel/hinge-profile-optimizer/blob/main/PRIVACY.md",
     "termsOfServiceURL": "https://github.com/poojizzel/hinge-profile-optimizer/blob/main/TERMS.md",
     "defaultPrompt": [
-      "Audit my current Tinder profile from these screenshots.",
+      "Audit my current Tinder or Bumble profile from these screenshots.",
       "Help me choose and order my six profile photos.",
-      "Interview me and write a Tinder bio that sounds like me."
+      "Interview me and write a Tinder or Bumble bio that sounds like me."
     ]
   }
 }

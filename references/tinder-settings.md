@@ -1,5 +1,7 @@
 # Tinder Settings Guide
 
+For Tinder only. For Bumble, use `bumble-settings.md`.
+
 Settings, visibility and activity on Tinder.
 
 **Evidence tiers:** *Tinder states* (published by the company), *third-party* (reported by guides or users), *conventional wisdom* (plausible, unverified). Features and prices differ by country and account, so check the user's app. *Last checked: December 2026.*

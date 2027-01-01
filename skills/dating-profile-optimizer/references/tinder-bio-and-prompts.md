@@ -1,5 +1,7 @@
 # Tinder Bio, Prompts and Profile Fields
 
+For Tinder only. For Bumble, use `bumble-bio-and-prompts.md`.
+
 What there is to write on a Tinder profile, how long it can be, and what to do with each field.
 
 **IMPORTANT:** Tinder changes its fields and shows different ones by country and account ([Editing your profile](https://www.help.tinder.com/hc/en-us/articles/115003339043-Editing-your-profile)). Always verify against the user's own app.

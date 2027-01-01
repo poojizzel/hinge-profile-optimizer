@@ -1,7 +1,7 @@
 {
-  "name": "tinder-profile-optimizer",
+  "name": "dating-profile-optimizer",
   "version": "2.0.0",
-  "description": "Research-backed Tinder profile audits, photo strategy, bio writing, settings review, and implementation support.",
+  "description": "Research-backed Tinder and Bumble profile audits, photo strategy, bio writing, settings review, and implementation support.",
   "author": {
     "name": "b1rdmania"
   },
@@ -10,6 +10,7 @@
   "license": "MIT",
   "keywords": [
     "tinder",
+    "bumble",
     "dating-profile",
     "profile-writing",
     "photo-selection"

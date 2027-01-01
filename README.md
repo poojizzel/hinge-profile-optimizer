@@ -1,8 +1,8 @@
-# Tinder Profile Optimizer
+# Dating Profile Optimizer
 
-**A research-backed Agent Skill for rebuilding a Tinder profile in about 45 minutes**
+**A research-backed Agent Skill for rebuilding a Tinder or Bumble profile in about 45 minutes**
 
-> **Auf Deutsch:** Dieses Repository ist eine Anleitung, mit der eine KI wie Claude dein Tinder-Profil verbessert: Bewertung, Interview, Fotos, Bio, Prompts, Einstellungen und die ersten vier Wochen. Die Anleitung selbst ist auf Englisch, die KI antwortet aber in deiner Sprache und schreibt deine Texte auf Deutsch. Zum Start lädst du Screenshots deines Profils hoch und schreibst: „Hilf mir, mein Tinder-Profil zu verbessern.“
+> **Auf Deutsch:** Dieses Repository ist eine Anleitung, mit der eine KI wie Claude dein Tinder- oder Bumble-Profil verbessert: Bewertung, Interview, Fotos, Bio, Prompts, Einstellungen und die ersten vier Wochen. Die Anleitung selbst ist auf Englisch, die KI antwortet aber in deiner Sprache und schreibt deine Texte auf Deutsch. Zum Start lädst du Screenshots deines Profils hoch und schreibst: „Das ist für Bumble“ oder „Das ist für Tinder“. Die KI richtet sich dann nach den Regeln dieser App.
 
 [![Plugin checks](https://github.com/poojizzel/hinge-profile-optimizer/actions/workflows/check-plugin-skill.yml/badge.svg)](https://github.com/poojizzel/hinge-profile-optimizer/actions/workflows/check-plugin-skill.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -21,13 +21,14 @@ This skill finds it and puts it where people can see it.
 
 It can audit profile screenshots, choose and order photos, interview you for better material, write a bio and prompt answers in your voice, review settings, or diagnose weak match quality. Use the full process or ask for one part.
 
-> Independent, unofficial project. Not affiliated with or endorsed by Tinder or Match Group. This is a Tinder adaptation of [b1rdmania/hinge-profile-optimizer](https://github.com/b1rdmania/hinge-profile-optimizer) (MIT).
+> Independent, unofficial project. Not affiliated with or endorsed by Tinder, Match Group or Bumble. This is a Tinder and Bumble adaptation of [b1rdmania/hinge-profile-optimizer](https://github.com/b1rdmania/hinge-profile-optimizer) (MIT).
 
 ## Start here
 
-1. Upload your current profile screenshots or candidate photos. Crop or blur names, workplaces, exact locations, children, and unrelated faces if they are not needed.
-2. Say what you want to change: more matches, better-fit matches, stronger photos, a better bio, or a complete rebuild.
-3. The skill will either start the full process or jump directly to the relevant phase.
+1. Say which app it is for: Tinder or Bumble. For both, you get a separate version for each.
+2. Upload your current profile screenshots or candidate photos. Crop or blur names, workplaces, exact locations, children, and unrelated faces if they are not needed.
+3. Say what you want to change: more matches, better-fit matches, stronger photos, a better bio, or a complete rebuild.
+4. The skill will either start the full process or jump directly to the relevant phase.
 
 ---
 
@@ -57,8 +58,8 @@ This is a **structured 8-phase process** that actually gets to know you first:
 | [Reality Check](SKILL.md#phase-3-reality-check) | Honest market math - who are you competing for? |
 | [Photos](references/photo-guidelines.md) | Evaluate, order, identify gaps |
 | [Copy](references/copy-principles.md) | Write the bio and prompts using *your* material, not templates |
-| [Bio and fields](references/tinder-bio-and-prompts.md) | What Tinder offers, limits, bio structure, examples |
-| [Settings](references/tinder-settings.md) | Optimize visibility, hide the clutter |
+| Bio and fields: [Tinder](references/tinder-bio-and-prompts.md), [Bumble](references/bumble-bio-and-prompts.md) | What the app offers, limits, structure, examples |
+| Settings: [Tinder](references/tinder-settings.md), [Bumble](references/bumble-settings.md) | Optimize visibility, hide the clutter |
 | [Implementation](SKILL.md#phase-7-implementation) | Put it live together |
 | [Algorithm](SKILL.md#phase-8-algorithm-strategy) | What to do in weeks 1-4 |
 
@@ -80,17 +81,17 @@ This isn't vibes. It's grounded in published research from actual journals, data
 
 **The market is unequal.** Bruch & Newman (2018), published in *Science Advances*, analyzed 200,000 users and found that desirability follows a power law. Most people pursue partners roughly 25% more desirable than themselves. The top profiles receive wildly disproportionate attention. This is why the skill focuses on differentiation and filtering rather than broad appeal — you're not trying to be liked by everyone.
 
-29 cited studies, platform data from Tinder and OkCupid, plus foundational work on signaling theory and self-disclosure. Claims are tagged by evidence tier. Full citations in [`references/research-findings.md`](references/research-findings.md).
+29 cited studies, platform data from Tinder, Bumble and OkCupid, plus foundational work on signaling theory and self-disclosure. Claims are tagged by evidence tier. Full citations in [`references/research-findings.md`](references/research-findings.md).
 
 ---
 
 ## Install
 
-The root `SKILL.md` and `references/` are the source. `skills/tinder-profile-optimizer/` holds a self-contained copy for plugin hosts.
+The root `SKILL.md` and `references/` are the source. `skills/dating-profile-optimizer/` holds a self-contained copy for plugin hosts.
 
 The GitHub repository still has its original name, `hinge-profile-optimizer`, so the addresses below contain it.
 
-**Claude (web, desktop, project):** use this repository as project context, or add `SKILL.md` and the seven files under `references/` to the project. Then ask: *"Hilf mir, mein Tinder-Profil zu verbessern."*
+**Claude (web, desktop, project):** use this repository as project context, or add `SKILL.md` and the nine files under `references/` to the project. Then ask: *"Hilf mir, mein Bumble-Profil zu verbessern."* (or Tinder)
 
 **Claude Code:**
 

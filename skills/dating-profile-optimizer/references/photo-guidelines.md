@@ -33,9 +33,9 @@ Photos dominate swipe decisions — research consistently shows they get most of
 
 ## Ideal Photo Mix (6 Photos)
 
-Tinder has room for up to nine photos (third-party figure, check the app) and advises at least five. Six strong ones are a good target. Add more only if each is as strong as the others and shows something new. Never keep a weak photo to fill a slot. In Tyson et al. (2016), going from one photo to three raised a male test profile from 44 to 238 matches after four hours.
+**Tinder** has room for up to nine photos (third-party figure, check the app) and advises at least five. **Bumble** has six places for photos and videos together and says four to six works best. Six strong ones are a good target on both. Add more only if each is as strong as the others and shows something new. Never keep a weak photo to fill a slot. In Tyson et al. (2016), going from one photo to three raised a male test profile from 44 to 238 matches after four hours.
 
-**Loops:** a short looping video can replace one photo, for example of a hobby. Not in position 1 unless the face is clear from the first frame.
+**Video:** a short video (a Loop on Tinder) can replace one photo, for example of a hobby. Not in position 1 unless the face is clear from the first frame.
 
 ### Position 1: The Opener
 **Purpose:** Make them want to see more
@@ -188,7 +188,7 @@ If they need new photos, suggest:
 
 ## Making Photos Work Without Captions
 
-Tinder has no caption field for each photo. A photo that needs explaining doesn't work, so the hook has to be visible.
+Neither app has a normal caption field for each photo. On Bumble a prompt can carry a photo, but that uses up one of the three prompts. A photo that needs explaining doesn't work, so the hook has to be visible.
 
 **Test:** show the photo to someone for two seconds. Can they say what is happening and ask a question about it?
 
@@ -207,7 +207,8 @@ Tinder has no caption field for each photo. A photo that needs explaining doesn'
 
 ## Preview Before Going Live
 
-- [ ] Check every photo in Tinder's preview, not only in the gallery
+- [ ] Check every photo in the app's own preview, not only in the gallery
 - [ ] No face cut off or covered by text and buttons
 - [ ] The first photo also works small, because it appears as a thumbnail in lists and chats
-- [ ] If Tinder can reorder photos automatically and that is switched on, decide on purpose whether to keep it
+- [ ] If the app can reorder photos automatically (Best Photo on Bumble) and that is switched on, decide on purpose whether to keep it
+- [ ] Using both apps? Check the crop in each. The same order is fine

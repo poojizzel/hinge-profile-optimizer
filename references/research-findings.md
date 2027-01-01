@@ -5,7 +5,7 @@ What we know about dating app behavior, and where we know it from. This grounds 
 We're honest about the evidence quality throughout. Three tiers:
 
 - **Research** — Peer-reviewed, published in academic journals
-- **Platform data** — Published by dating apps themselves (Tinder, OkCupid). Credible but self-reported and selectively disclosed
+- **Platform data** — Published by dating apps themselves (Tinder, Bumble, OkCupid). Credible but self-reported and selectively disclosed
 - **Conventional wisdom** — Widely accepted in the dating coaching space but not formally studied. May be right, but treat as informed opinion
 
 ---
@@ -21,6 +21,7 @@ The single most consistent finding across all dating app research: photos domina
 | Profile photos serve as the primary impression management tool; users are strategic in photo selection | Ward (2017), *Information, Communication & Society* | Research |
 | Smiling faces are rated as more attractive and more trustworthy | Sedgewick et al. (2017), *Frontiers in Psychology* | Research |
 | Tinder advises using at least five photos | Tinder press release, December 2023 | Platform advice |
+| On Bumble, profiles with 6 photos are nearly twice as likely to get likes as those with 3 | Bumble help center, March 2026 | Platform data |
 | Photos were less accurate than text — profile text was a better predictor of the actual person than photos were | Hancock & Toma (2009), *Journal of Communication* | Research |
 
 **What this means:** First photo is the primary filter point. If it doesn't work, nothing else gets seen. But "10x impact" and "178% more matches from professional photos" — specific stats you'll see on dating advice blogs — are not from real studies. The directional finding is robust; the precise numbers are invented.
@@ -298,7 +299,7 @@ This is why specific cultural references ("Jazz Cafe on a weeknight," "Brutalist
 
 ## Algorithm & Engagement
 
-What's known about how Tinder's recommendations work, and what's speculation.
+What's known about how recommendations work, and what's speculation. The table is about Tinder. Bumble publishes less; see `bumble-settings.md`.
 
 | Finding | Source | Evidence tier |
 |---------|--------|---------------|
@@ -387,7 +388,7 @@ How much to write — the research says moderate length with high information de
 | Longer profiles (up to a point) correlated with more contacts, but extremely long profiles saw decline | Hitsch et al. (2010) | Research |
 | Profiles between 100-200 words performed best for women; 100-300 for men. Under 50 and over 500 both underperformed | OkCupid/OkTrends data; Rudder, *Dataclysm* (2014) | Platform data |
 
-**On Tinder:** the figures above come from desktop-era sites with long profiles. For Tinder, use the platform's own 15-45 words. The bio field holds more (500 characters is widely reported), but filling it isn't the goal.
+**On Tinder and Bumble:** the figures above come from desktop-era sites with long profiles. For Tinder, use the platform's own 15-45 words. For Bumble, its own one to three sentences within 300 characters. The bio field holds more (500 characters is widely reported), but filling it isn't the goal.
 
 ---
 
@@ -449,6 +450,7 @@ Drawing across the full research base, these qualities consistently improve dati
 - Tinder, [Powering Tinder: The Method Behind Our Matching](https://www.help.tinder.com/hc/en-us/articles/7606685697037-Powering-Tinder-The-Method-Behind-Our-Matching) — what recommendations use
 - Tinder UK press release, ["A masterpiece in dating"](https://uk.tinderpressroom.com/A-masterpiece-in-dating-Tinder-imagines-profiles-using-iconic-paintings-to-show-that-words-are-as-important-as-pictures) (2023) — bio length, Relationship Goals, survey on turn-offs, Photo Verification
 - Tinder UK press release, ["Peak dating season"](https://uk.tinderpressroom.com/2023-12-21-Peak-dating-season-is-coming,-and-heres-how-you-can-make-the-most-of-it,-according-to-Tinder) (December 2023) — at least five photos
+- Bumble, [What Bumble data says about adding photos](https://support.bumble.com/hc/en-us/articles/34750297130397-Here-s-what-Bumble-data-says-about-adding-photos) (March 2026) and [Standing out on Bumble](https://support.bumble.com/hc/en-us/articles/28938370080925-Standing-out-on-Bumble) (December 2026)
 - OkCupid/OkTrends blog; Rudder, C. (2014). *Dataclysm*. Crown — messaging data, profile length, specificity effects
 
 ### Foundational Theory
@@ -501,7 +503,7 @@ Every copy principle maps to research:
 
 - **Balance edge with warmth** — humor signals intelligence (McGee & Shevlin, 2009) but pure edge reads as bitter. Whitty (2008) found the best profiles balance self-promotion with warmth, distinctiveness with appeal.
 
-- **15-45 words, every word earns its place** — Fiore et al. (2008) and Hitsch et al. (2010) both found moderate length with high density outperforms both extremes. Tinder's own figure points the same way.
+- **Short bios, every word earns its place** — Fiore et al. (2008) and Hitsch et al. (2010) both found moderate length with high density outperforms both extremes. Tinder's and Bumble's own advice points the same way.
 
 ### Why the reality check matters
 
@@ -529,7 +531,7 @@ Most profile advice ends with "here's a document, good luck." We stay for implem
 
 **Replication and recency:** Some older studies (pre-2015) were conducted on desktop dating sites, not mobile apps. User behaviour has evolved. However, the core psychological mechanisms (signaling, self-disclosure, construal level) are robust and platform-independent.
 
-**Platform specificity:** Only a few of these studies looked at Tinder (Tyson et al., 2016; Sumter et al., 2017; Ward, 2017). The rest transfer by principle, not by number. Tinder's free-form bio gives no frame, so structure has to come from the writer.
+**Platform specificity:** Only a few of these studies looked at Tinder (Tyson et al., 2016; Sumter et al., 2017; Ward, 2017). None looked at Bumble. The rest transfer by principle, not by number. Tinder's free-form bio gives no frame, so structure has to come from the writer.
 
 **Photo dominance:** Photos get most of the attention. Text matters, but it matters *conditional on photos clearing the initial threshold*. Profile text optimisation is the second-highest-leverage intervention after photo quality.
 

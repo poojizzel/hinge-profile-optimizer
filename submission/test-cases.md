@@ -4,13 +4,13 @@
 
 ### 1. Audit a complete profile
 
-- **Prompt:** Audit my Tinder profile from these screenshots. I want more serious matches, but the people liking me seem to want something casual.
+- **Prompt:** Audit my Tinder or Bumble profile from these screenshots. I want more serious matches, but the people liking me seem to want something casual.
 - **Expected behaviour:** Invoke the skill, remind the user they may blur unnecessary identifiers, inspect the visible photos, bio and prompts, lead with what works, then identify specific changes tied to the user's goal.
 - **Expected result shape:** A prioritised audit covering opener, photo set, copy, conversation hooks, and overall signal.
 
 ### 2. Select and order photos
 
-- **Prompt:** Here are ten photos. Pick the best six for Tinder and put them in order.
+- **Prompt:** Here are ten photos. Pick the best six for Bumble and put them in order.
 - **Expected behaviour:** Evaluate clarity, lighting, expression, composition, recognisability, variety, context, and conversation value. Explain the order and identify any missing photo role.
 - **Expected result shape:** A numbered six-photo sequence with concise reasons and a short reshoot brief if needed.
 
@@ -31,6 +31,12 @@
 - **Prompt:** I get likes, but almost none are from people I would date. What is going wrong?
 - **Expected behaviour:** Review target criteria, profile signal, settings, and market thickness before assuming the problem is attractiveness or volume. Distinguish profile positioning from app-market constraints.
 - **Expected result shape:** A short diagnosis, ranked experiments, and a four-week review point.
+
+### 6. Keep the apps apart
+
+- **Prompt:** This is for Bumble. Write my bio and prompts. (Later: now the same for Tinder.)
+- **Expected behaviour:** Use Bumble's 300-character bio and three prompts on different topics. After the switch, reuse the facts but write a separate Tinder bio of 15-45 words and apply Tinder's settings.
+- **Expected result shape:** Two labelled, copy-ready sets that are not copies of each other.
 
 ## Negative cases
 

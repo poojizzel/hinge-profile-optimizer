@@ -4,6 +4,10 @@ Use this framework to evaluate existing profiles. Score each category, identify 
 
 ---
 
+**Name the app first.** The weights are the same for Tinder and Bumble, but the text and completeness tables differ. Don't compare scores between the two apps.
+
+---
+
 ## Overall Scoring
 
 | Category | Weight | What to Assess |
@@ -13,7 +17,7 @@ Use this framework to evaluate existing profiles. Score each category, identify 
 | Completeness | 10% | Enough photos, bio, interests, Relationship Goals |
 | Signaling | 15% | What the profile actually communicates |
 
-**Why these weights:** On Tinder people see a full-screen photo first and swipe on the whole profile, so photos weigh half. Text still counts: in Tyson et al. (2016), male test profiles on Tinder got about four times as many matches from women with a bio as without one, and one photo did far worse than three. Creative text also predicts attractiveness beyond photos (Fiore et al., 2008). Completeness is lower than on prompt-based apps because Tinder has fewer mandatory fields. The exact percentages are a practical framework, not from a specific study.
+**Why these weights:** On both apps people see a full-screen photo first and swipe on the whole profile, so photos weigh half. Text still counts: in Tyson et al. (2016), male test profiles on Tinder got about four times as many matches from women with a bio as without one, and one photo did far worse than three. Creative text also predicts attractiveness beyond photos (Fiore et al., 2008). There is no comparable experiment for Bumble, so the same split is an assumption there. The exact percentages are a practical framework, not from a specific study.
 
 ---
 
@@ -57,7 +61,7 @@ Use this framework to evaluate existing profiles. Score each category, identify 
 
 ## Bio and Prompt Evaluation (25%)
 
-### Bio
+### Tinder: Bio
 
 | Criteria | Points |
 |----------|--------|
@@ -71,9 +75,22 @@ Use this framework to evaluate existing profiles. Score each category, identify 
 
 **No bio = 0 points, and always one of the three top fixes.**
 
-### Prompts (only if the user's app offers them)
+### Tinder: Prompts (only if the user's app offers them)
 
 Judge each answer: Is it specific? Does it give someone something to say? Does it add something the bio doesn't? Good prompts can lift the bio score by up to 1 point (maximum 10). If the app has no prompts, never deduct for it.
+
+### Bumble: Bio and Three Prompts
+
+| Criteria | Points |
+|----------|--------|
+| Bio: strong first line, specific, under 300 characters | /3 |
+| Prompts: specific answers, one concrete scene each | /3 |
+| At least one easy thing to reply to | /2 |
+| Four different topics, no repetition | /1 |
+| Prompt and answer read as one correct sentence, spelling | /1 |
+| **Total** | **/10** |
+
+An empty bio gets 0 of its 3 points, and an empty prompt costs 1 of the 3 prompt points. Praise from the app itself ("great answer") is not evidence.
 
 ### Generic Phrase Penalties
 Deduct points for:
@@ -91,6 +108,8 @@ Deduct points for:
 
 ## Completeness (10%)
 
+### Tinder
+
 | Element | Points |
 |---------|--------|
 | At least 5 good photos | /3 |
@@ -102,6 +121,20 @@ Deduct points for:
 | **Total** | **/10** |
 
 Tinder's own advice is at least five photos (platform advice, 2023). Don't reward filling slots with weak photos.
+
+### Bumble
+
+| Element | Points |
+|---------|--------|
+| 6 good photos (4-5: 2 points, 2-3: 1 point) | /3 |
+| All three prompts answered (1 point each) | /3 |
+| Bio filled in | /1 |
+| Interests chosen on purpose | /1 |
+| Looking for set | /1 |
+| Useful details filled in, verification considered | /1 |
+| **Total** | **/10** |
+
+Bumble reports that profiles with 6 photos get clearly more likes than those with 3 (platform data, 2026).
 
 ---
 

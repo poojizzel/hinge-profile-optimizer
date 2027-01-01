@@ -2,9 +2,9 @@
 
 Effective 28 December 2026.
 
-Tinder Profile Optimizer is an open-source dating-profile guidance plugin distributed under the MIT License. It provides research-informed suggestions for profile photos, bio, prompts, settings, and presentation.
+Dating Profile Optimizer is an open-source dating-profile guidance plugin distributed under the MIT License. It provides research-informed suggestions for profile photos, bio, prompts, settings, and presentation.
 
-Tinder Profile Optimizer is an independent, unofficial project. It is not affiliated with, sponsored by, or endorsed by Tinder or Match Group. Tinder and related names and marks belong to their respective owners.
+Dating Profile Optimizer is an independent, unofficial project. It is not affiliated with, sponsored by, or endorsed by Tinder, Match Group or Bumble. Tinder, Bumble and related names and marks belong to their respective owners.
 
 Suggestions are subjective and may be incomplete, inaccurate, or unsuitable for a particular person or dating market. The plugin does not guarantee matches, dates, relationships, safety, compatibility, or any other outcome. Users remain responsible for the truthfulness of their profiles, their interactions, and their personal safety.
 

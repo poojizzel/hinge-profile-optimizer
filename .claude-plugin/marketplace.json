@@ -1,17 +1,17 @@
 {
-  "name": "tinder-profile-optimizer",
+  "name": "dating-profile-optimizer",
   "owner": {
     "name": "b1rdmania",
     "email": ""
   },
   "metadata": {
-    "description": "Research-backed Tinder dating profile optimization. Discovery interview, game theory analysis, photo strategy, copy creation, and settings optimization.",
+    "description": "Research-backed Tinder and Bumble dating profile optimization. Discovery interview, game theory analysis, photo strategy, copy creation, and settings optimization.",
     "version": "2.0.0"
   },
   "plugins": [
     {
-      "name": "tinder-profile-optimizer",
-      "description": "Research-backed Tinder profile optimization covering audit, discovery, photo strategy, bio writing, settings, implementation, and post-launch review.",
+      "name": "dating-profile-optimizer",
+      "description": "Research-backed Tinder and Bumble profile optimization covering audit, discovery, photo strategy, bio writing, settings, implementation, and post-launch review.",
       "source": "./",
       "strict": false,
       "skills": ["./"]

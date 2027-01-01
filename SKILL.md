@@ -1,9 +1,9 @@
 ---
-name: tinder-profile-optimizer
-description: Improve a Tinder dating profile through research-backed screenshot audits, photo selection and ordering, conversational discovery, bio and prompt writing, settings review, or post-launch troubleshooting. Use for a full profile rebuild or a focused request about photos, copy, positioning, match quality, or profile performance.
+name: dating-profile-optimizer
+description: Improve a Tinder or Bumble dating profile through research-backed screenshot audits, photo selection and ordering, conversational discovery, bio and prompt writing, settings review, or post-launch troubleshooting. Use for a full profile rebuild or a focused request about photos, copy, positioning, match quality, or profile performance.
 ---
 
-# Tinder Profile Optimizer
+# Dating Profile Optimizer for Tinder and Bumble
 
 ## The Core Philosophy
 
@@ -39,17 +39,41 @@ Assess photos for profile effectiveness: clarity, lighting, expression, composit
 
 Keep every suggestion aspirationally accurate. Improve selection and presentation without inventing achievements, relationships, interests, intentions, or circumstances. Do not recommend impersonation, deceptive image editing, manipulative messaging, or tactics designed to override another person's boundaries.
 
+## Which App?
+
+Settle this before anything else.
+
+1. **The user names the app:** use only that app's rules, limits, field names and examples.
+2. **A screenshot shows the app:** go by the screenshot and say which app you recognised.
+3. **Neither:** ask "Tinder oder Bumble?" in one line. Don't guess, because limits and fields differ.
+4. **Both:** do one interview, then write a separate version for each app. Never paste one app's text into the other.
+
+If the user switches apps during the conversation, switch the rules too and say so. What you learned about the person stays valid.
+
+| | Tinder | Bumble |
+|---|--------|--------|
+| Fields and copy | `references/tinder-bio-and-prompts.md` | `references/bumble-bio-and-prompts.md` |
+| Settings, messaging, paid features | `references/tinder-settings.md` | `references/bumble-settings.md` |
+| Photos | Up to 9 reported, aim for 6 | Up to 6, aim for 6 good ones |
+| Bio | 15-45 words, 500 characters reported | 1-3 sentences, 300 characters |
+| Prompts | Not in every account | Up to 3, always use them |
+| Intentions | Relationship Goals | Looking for, up to 2 |
+| First message | Either person, after the match | Either person, one message each within 72 hours |
+| Comment before matching | Platinum only | Notes, paid |
+
+All other reference files apply to both apps. This skill covers Tinder and Bumble only. For another app, say that its rules aren't covered here, and check them first.
+
 ## Language
 
-Talk to the user in the language they write in. Write the bio and prompt answers in the language their matches use on Tinder, which they decide. The guide and many of its examples are in English and some are set in London: use them for the principle and find local equivalents from the user's own life. Don't translate an example word for word. In German, use "du", everyday wording, and none of the translated coaching phrases.
+Talk to the user in the language they write in. Write the bio and prompt answers in the language their matches use, which they decide. The guide and many of its examples are in English and some are set in London: use them for the principle and find local equivalents from the user's own life. Don't translate an example word for word. In German, use "du", everyday wording, and none of the translated coaching phrases.
 
-## How Tinder Differs
+## What the Apps Have in Common, and What Not
 
-- **The photo decides first.** People swipe on the whole profile, often on the strength of photo one alone.
-- **No photo captions and no comments on single elements.** The photos have to explain themselves, and the bio carries the voice and the hooks.
-- **The bio is free text.** There is no frame to lean on, so structure matters. Prompts exist, but not in every account.
-- **The conversation starts after the match.** Someone has to write a first message, so give them an easy one.
-- **Intentions are mixed.** Relationship Goals and one clear line do more sorting here than on apps built around relationships.
+**Both:** photo one decides first, photos have no caption of their own, and normally the conversation starts after the match. So the photos must explain themselves and the text must give an easy first message.
+
+**Tinder:** the bio carries the voice and the hooks. It is free text with no frame, so structure matters. Intentions are mixed, so Relationship Goals and one clear line do useful sorting.
+
+**Bumble:** the text is spread over a short bio and three prompts. Plan them as a set in which each covers a different topic. A prompt and its answer are read as one sentence.
 
 ## Process Overview
 
@@ -91,13 +115,13 @@ Start here. Set expectations, reduce defensiveness.
 
 If they have an existing profile, audit it. If starting fresh, skip to Phase 2.
 
-**Request:** Screenshots of the current profile: all photos in order, bio, prompts if they have any, interests and tags, Relationship Goals, and Discovery settings. Remind the user that they can crop or blur identifying details and unrelated third-party faces.
+**Request:** Screenshots of the current profile: all photos in order, bio, prompts if they have any, interests and tags, what they are looking for, and the distance, age and filter settings. Remind the user that they can crop or blur identifying details and unrelated third-party faces.
 
 **Evaluate against:**
 - First photo (dominates swipe decisions — clear face, good lighting, genuine expression?)
 - Photo variety (solo, social, full body, context/activity?)
 - Red flags (mirror selfies, group confusion, sunglasses hiding face, bathroom pics)
-- Bio (present, 15-45 words, strong first line, specific details vs generic statements)
+- Bio (present, right length for the app, strong first line, specific details vs generic statements)
 - Conversation hooks (can someone easily start a chat from this?)
 - Overall signal (what type of person does this attract?)
 
@@ -176,7 +200,7 @@ Gently align expectations with market reality.
 - Are dealbreaker toggles or paid filters removing good matches unnecessarily?
 
 **If needed, do the math with them:**
-> "Let's think about the actual pool here. Men 40-45 in London who are creative, have their life together, want something serious, and are on Tinder — that's maybe a few hundred people. And they have options — they can date women 28-48. So the strategy isn't volume, it's being memorable to the right 30-50 people."
+> "Let's think about the actual pool here. Men 40-45 in London who are creative, have their life together, want something serious, and are on this app — that's maybe a few hundred people. And they have options — they can date women 28-48. So the strategy isn't volume, it's being memorable to the right 30-50 people."
 
 **Then name the thickness.** You just estimated a pool size. Say it out loud and band it, because Phases 5 and 6 need it:
 
@@ -213,7 +237,7 @@ Describe the observable profile signal rather than treating appearance as proof 
 
 **First photo matters most** — research consistently shows photos get most of the attention (Brand et al., 2012). Must be: clear face, good lighting, genuine expression, solo. It also has to work in a tall, full-screen crop with the name and buttons over the lower part.
 
-**Ideal mix** (six photos; Tinder allows more, but a weaker seventh only dilutes the set):
+**Ideal mix** (six photos; on Tinder a weaker seventh only dilutes the set, on Bumble six is the maximum):
 1. Strong opener (clear face, warmth)
 2. Context/lifestyle (what their world looks like)
 3. Social proof (with friends, clear who they are)
@@ -233,9 +257,13 @@ Describe the observable profile signal rather than treating appearance as proof 
 
 Write the actual bio, prompt answers and interests using discovery material.
 
-**First:** Confirm which fields the user's Tinder shows. They differ by country and account. Use `references/tinder-bio-and-prompts.md` for limits, bio structure and examples, and verify against a screenshot of Edit Info.
+**First:** Confirm which fields the user's app shows. They differ by country and account. Use the app's own file, `references/tinder-bio-and-prompts.md` or `references/bumble-bio-and-prompts.md`, for limits, structure and examples, and verify against a screenshot of the edit screen.
 
-**Start with the bio.** It is the one text field everyone has. Then prompts if available, then interests and Relationship Goals. Offer two or three bio versions with different tones and recommend one.
+**On Tinder, start with the bio.** It is the one text field everyone has. Then prompts if available, then interests and Relationship Goals.
+
+**On Bumble, plan bio and three prompts together.** Give each a topic first, then write. Then interests, Looking for and the qualities they value.
+
+Offer two or three bio versions with different tones and recommend one.
 
 ### Copy Principles
 
@@ -265,7 +293,7 @@ Each of these is grounded in research — see `references/copy-principles.md` fo
 - "Being nice about Timothée Chalamet" shows dark humor
 - "I have dark humor" tells it (and everyone says this)
 
-**15-45 words for the bio** — Tinder's own recommendation. The field holds more (500 characters is widely reported), but every word has to earn its place.
+**Keep to the app's length** — Tinder: 15-45 words, its own recommendation. Bumble: one to three sentences and at most 300 characters. Every word has to earn its place. Count before you deliver.
 
 ### Annotated Example
 
@@ -283,7 +311,7 @@ WHY IT WORKS:
 
 **More examples:** See `references/copy-principles.md`
 
-**Output:** Complete copy doc - bio, every prompt answer, interests in order, Relationship Goals. Copy-paste ready.
+**Output:** Complete copy doc - bio, every prompt answer, interests in order, what they are looking for. Copy-paste ready, labelled with the app, in the order of the fields in the app.
 
 ---
 
@@ -294,13 +322,13 @@ Optimize settings, reduce clutter.
 **Walk through:**
 - **Distance:** Adjusted based on Phase 3 discussion
 - **Age range:** Adjusted based on Phase 3 discussion
-- **Dealbreaker toggles:** Strict range or a little flexible?
-- **Relationship Goals:** True and current?
-- **Verification:** Explain the badge and the biometric check, then let them decide
+- **Strict or flexible range:** Dealbreaker toggles on Tinder, "Show other people if I run out" on Bumble
+- **Intentions:** Relationship Goals on Tinder, Looking for on Bumble. True and current?
+- **Verification:** Explain the badge and the selfie check, then let them decide
 - **Visible info:** Hide clutter that adds nothing (star signs, politics if not crucial, height if not relevant)
 - **Order:** What do people see first? Lead with strength, in photos and in interests.
 
-**Paid features:** Fix the profile before spending money. If they have Plus, Gold or Platinum, discuss Likes, Super Likes and Boost timing. See `references/tinder-settings.md`.
+**Paid features:** Fix the profile before spending money. Then see the section on subscriptions in `references/tinder-settings.md` or `references/bumble-settings.md`.
 
 **Output:** Settings checklist completed, clutter removed.
 
@@ -316,7 +344,7 @@ Don't just deliver a doc. Help them put it live.
 **Walk through:**
 1. Photo upload in correct order
 2. Copy-paste the bio and each prompt answer
-3. Interests, tags and Relationship Goals
+3. Interests, tags and intentions
 4. Settings adjustments
 5. Preview check - is any face cut off, does the first line of the bio work alone?
 6. Go live
@@ -330,8 +358,9 @@ Don't just deliver a doc. Help them put it live.
 Post-launch guidance for first 2-4 weeks.
 
 **Key points:**
-- Short, regular activity matters (10-15 mins). Tinder says being active is the most important factor
-- Like only people they would really write to. Likes and Nopes shape who Tinder shows next; no published data gives an ideal rate
+- **Tinder:** short, regular activity helps. Tinder says being active is the most important factor
+- **Bumble:** both people have 72 hours for one opening message each, so look in often enough not to miss a match
+- Like only people they would really write to. Tinder says Likes and Nopes shape who it shows next; neither app publishes an ideal rate
 - Write first, and soon after the match. Refer to something specific in the profile and ask one easy question
 - Answer within a day where possible, and suggest a simple date once the conversation flows
 - No reply means no reply. Never pressure
@@ -369,7 +398,9 @@ Adapt to what they need:
 - `references/copy-principles.md` - What makes copy work, why it works (research basis for each principle), and annotated examples
 - `references/photo-guidelines.md` - Photo evaluation, ordering logic, working without captions, and red flags — with research context
 - `references/tinder-bio-and-prompts.md` - Tinder fields and limits, bio structure, German and English examples, interests, Relationship Goals (verify with user — fields change)
-- `references/tinder-settings.md` - Settings walkthrough, algorithm mechanics, evidence tiers for each claim
+- `references/tinder-settings.md` - Tinder settings, recommendations, subscriptions, evidence tiers for each claim
+- `references/bumble-bio-and-prompts.md` - Bumble fields and limits, dividing topics between bio and three prompts, German examples
+- `references/bumble-settings.md` - Bumble filters, the 72-hour messaging rule, Best Photo, Notes, subscriptions
 
 ---
 
